@@ -1,4 +1,77 @@
 {
   "schema": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "shulchan_aruch_cm",
+      "work": "shulchan_aruch",
+      "part": "cm",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_cm.json.gz",
+      "bytes": 692967,
+      "sha256": "e178896eb8257d30e66cd9988cf29371de731e4b09233ded7ad2fb6fc202f1a7",
+      "title": {
+        "he": "שולחן ערוך – חושן משפט",
+        "en": "Shulchan Aruch – Choshen Mishpat",
+        "fr": "Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Shulchan Aruch Choshen Mishpat, Lemberg 1898",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "shulchan_aruch_eh",
+      "work": "shulchan_aruch",
+      "part": "eh",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_eh.json.gz",
+      "bytes": 296847,
+      "sha256": "18a7a3d75cc3e953be767dc474b2fb01cc826ed61d5e33fe9f868ef8530d53b4",
+      "title": {
+        "he": "שולחן ערוך – אבן העזר",
+        "en": "Shulchan Aruch – Even HaEzer",
+        "fr": "Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Apei Ravrevei, Lemberg 1886",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "shulchan_aruch_oc",
+      "work": "shulchan_aruch",
+      "part": "oc",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_oc.json.gz",
+      "bytes": 562832,
+      "sha256": "c77577ab6e99f33961cfed44efb0ccbd840bca5623bb0577f5005909349693f1",
+      "title": {
+        "he": "שולחן ערוך – אורח חיים",
+        "en": "Shulchan Aruch – Orach Chayim",
+        "fr": "Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Maginei Eretz, Lemberg 1893",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "shulchan_aruch_yd",
+      "work": "shulchan_aruch",
+      "part": "yd",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_yd.json.gz",
+      "bytes": 564383,
+      "sha256": "a696f00aec3a7a62a092d7cc0b737ade943a391e56f2feca546a03f02f075d8f",
+      "title": {
+        "he": "שולחן ערוך – יורה דעה",
+        "en": "Shulchan Aruch – Yoreh De'ah",
+        "fr": "Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Ashlei Ravrevei, Lemberg 1888",
+      "licence": "Public Domain",
+      "min_app": 2
+    }
+  ]
 }
