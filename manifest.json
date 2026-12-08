@@ -17,7 +17,27 @@
       },
       "credit": "Shulchan Aruch Choshen Mishpat, Lemberg 1898",
       "licence": "Public Domain",
-      "min_app": 2
+      "min_app": 2,
+      "variant": "lemberg"
+    },
+    {
+      "id": "shulchan_aruch_cm_nikud",
+      "work": "shulchan_aruch",
+      "part": "cm",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_cm_nikud.json.gz",
+      "bytes": 705554,
+      "sha256": "a5b159b60576290d702810c31e95722cfaefcbedb1a3cb319ff24dbbff43ed44",
+      "title": {
+        "he": "שולחן ערוך – חושן משפט (מנוקד)",
+        "en": "Shulchan Aruch – Choshen Mishpat (with vowels)",
+        "fr": "Choulhan Aroukh – Hochen Michpat (avec voyelles)"
+      },
+      "credit": "Rabbi Pinchas Reuven (Torat Emet)",
+      "licence": "CC BY-NC",
+      "min_app": 2,
+      "variant": "nikud"
     },
     {
       "id": "shulchan_aruch_eh",
@@ -35,7 +55,27 @@
       },
       "credit": "Apei Ravrevei, Lemberg 1886",
       "licence": "Public Domain",
-      "min_app": 2
+      "min_app": 2,
+      "variant": "lemberg"
+    },
+    {
+      "id": "shulchan_aruch_eh_nikud",
+      "work": "shulchan_aruch",
+      "part": "eh",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_eh_nikud.json.gz",
+      "bytes": 319686,
+      "sha256": "cd48024a88b4311f0473ea700aee3fe2dbdd52aa5d0a25f2f6702f6472cac80d",
+      "title": {
+        "he": "שולחן ערוך – אבן העזר (מנוקד)",
+        "en": "Shulchan Aruch – Even HaEzer (with vowels)",
+        "fr": "Choulhan Aroukh – Even Haézer (avec voyelles)"
+      },
+      "credit": "Rabbi Pinchas Reuven (Torat Emet)",
+      "licence": "CC BY-NC",
+      "min_app": 2,
+      "variant": "nikud"
     },
     {
       "id": "shulchan_aruch_oc",
@@ -53,7 +93,27 @@
       },
       "credit": "Maginei Eretz, Lemberg 1893",
       "licence": "Public Domain",
-      "min_app": 2
+      "min_app": 2,
+      "variant": "lemberg"
+    },
+    {
+      "id": "shulchan_aruch_oc_nikud",
+      "work": "shulchan_aruch",
+      "part": "oc",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_oc_nikud.json.gz",
+      "bytes": 577118,
+      "sha256": "40627a3eed164da79f78220d7fa934f6bb1c9054de0843aae1d6e14b38ec4df3",
+      "title": {
+        "he": "שולחן ערוך – אורח חיים (מנוקד)",
+        "en": "Shulchan Aruch – Orach Chayim (with vowels)",
+        "fr": "Choulhan Aroukh – Orah Haïm (avec voyelles)"
+      },
+      "credit": "Rabbi Pinchas Reuven (Torat Emet)",
+      "licence": "CC BY-NC",
+      "min_app": 2,
+      "variant": "nikud"
     },
     {
       "id": "shulchan_aruch_yd",
@@ -71,7 +131,27 @@
       },
       "credit": "Ashlei Ravrevei, Lemberg 1888",
       "licence": "Public Domain",
-      "min_app": 2
+      "min_app": 2,
+      "variant": "lemberg"
+    },
+    {
+      "id": "shulchan_aruch_yd_nikud",
+      "work": "shulchan_aruch",
+      "part": "yd",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/shulchan_aruch_yd_nikud.json.gz",
+      "bytes": 609963,
+      "sha256": "4b2040dbfb21cc15c988f98da7ce21cfc3c3ed9321e85fb4433cf890858e7b15",
+      "title": {
+        "he": "שולחן ערוך – יורה דעה (מנוקד)",
+        "en": "Shulchan Aruch – Yoreh De'ah (with vowels)",
+        "fr": "Choulhan Aroukh – Yoré Déa (avec voyelles)"
+      },
+      "credit": "Rabbi Pinchas Reuven (Torat Emet)",
+      "licence": "CC BY-NC",
+      "min_app": 2,
+      "variant": "nikud"
     }
   ]
 }
