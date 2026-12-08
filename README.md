@@ -6,4 +6,6 @@ This repository holds only books that are cleared for distribution, each with it
 
 Layout: `manifest.json` lists every pack (id, work, part, version, size, sha256, titles in he/en/fr, credit line, licence, minimum app version). The pack files are in `packs/`. The app checks size and sha256 after each download.
 
+Two versions of every part: the Lemberg edition (public domain, with commentator anchors) and the vowelled Torat Emet text (`_nikud`, CC BY-NC, no anchors). `variant` in the manifest tells them apart; the app lets the user choose.
+
 Status: first packs added, 8 Dec 2026: the four parts of the Shulchan Aruch (Orach Chayim, Yoreh De'ah, Even HaEzer, Choshen Mishpat; public-domain Lemberg editions with the Rema's glosses kept separate). They need app version 2 or later, which has the Shulchan Aruch reader (not yet released).
