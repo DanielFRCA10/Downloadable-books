@@ -4,4 +4,6 @@ Public distribution repository of the HaBayit app (free, non-commercial). The ap
 
 This repository holds only books that are cleared for distribution, each with its credit line and licence in `manifest.json`. The master copy of all books is kept in a separate private repository.
 
-Status: empty. The first packs will be added after conversion and checking.
+Layout: `manifest.json` lists every pack (id, work, part, version, size, sha256, titles in he/en/fr, credit line, licence, minimum app version). The pack files are in `packs/`. The app checks size and sha256 after each download.
+
+Status: first packs added, 8 Dec 2026: the four parts of the Shulchan Aruch (Orach Chayim, Yoreh De'ah, Even HaEzer, Choshen Mishpat; public-domain Lemberg editions with the Rema's glosses kept separate). They need app version 2 or later, which has the Shulchan Aruch reader (not yet released).
