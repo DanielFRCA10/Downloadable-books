@@ -2,6 +2,1122 @@
   "schema": 1,
   "packs": [
     {
+      "id": "mishnah_arakhin",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_arakhin.json.gz",
+      "bytes": 8709,
+      "sha256": "c6109420124880c358348f037b4bf66e28d762216e21e1cd0c1672335d05eddf",
+      "title": {
+        "he": "משנה ערכין",
+        "en": "Mishnah Arakhin",
+        "fr": "Michna Arakhin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_avodah_zarah",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_avodah_zarah.json.gz",
+      "bytes": 8340,
+      "sha256": "f753bc8b4f0776040c1dac349f5ca19968cee106f2e08f9d15d1ba776c010c13",
+      "title": {
+        "he": "משנה עבודה זרה",
+        "en": "Mishnah Avodah Zarah",
+        "fr": "Michna Avoda Zara"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_bava_batra",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_bava_batra.json.gz",
+      "bytes": 14432,
+      "sha256": "63008d58e94c372622920f1631e55881a63e5e9a9a66d28c4af84de5dfad0673",
+      "title": {
+        "he": "משנה בבא בתרא",
+        "en": "Mishnah Bava Batra",
+        "fr": "Michna Bava Batra"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_bava_kamma",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_bava_kamma.json.gz",
+      "bytes": 13245,
+      "sha256": "be9fdff10dbd2f0333d1f19209a81d4594eae81ac835095281eb19c39f87fdf1",
+      "title": {
+        "he": "משנה בבא קמא",
+        "en": "Mishnah Bava Kamma",
+        "fr": "Michna Bava Kama"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_bava_metzia",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_bava_metzia.json.gz",
+      "bytes": 15853,
+      "sha256": "7b6c8f73bf88a78c3e5132afb5db6daa53352c99fffdc29ed64c727a15b9ed1c",
+      "title": {
+        "he": "משנה בבא מציעא",
+        "en": "Mishnah Bava Metzia",
+        "fr": "Michna Bava Metsia"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_beitzah",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_beitzah.json.gz",
+      "bytes": 5536,
+      "sha256": "268ecd0899c2bba2da36390d8d9297b8011938c8791ec6cf306816f2892b2187",
+      "title": {
+        "he": "משנה ביצה",
+        "en": "Mishnah Beitzah",
+        "fr": "Michna Beitsa"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_bekhorot",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_bekhorot.json.gz",
+      "bytes": 12153,
+      "sha256": "59493377d0720c1060aad04e5b9994b65e2e64e01bb89d70bcc920a02189c729",
+      "title": {
+        "he": "משנה בכורות",
+        "en": "Mishnah Bekhorot",
+        "fr": "Michna Bekhorot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_berakhot",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_berakhot.json.gz",
+      "bytes": 7828,
+      "sha256": "1318c18455cf3960e6a617b8b4b6c906ec2731ed00f40323a5e0f8514eda4782",
+      "title": {
+        "he": "משנה ברכות",
+        "en": "Mishnah Berakhot",
+        "fr": "Michna Berakhot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_bikkurim",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_bikkurim.json.gz",
+      "bytes": 5394,
+      "sha256": "71560abf9a85dc7df9c8c27f2166907c4102d3b3dedf245e9969f7c0bfc885bf",
+      "title": {
+        "he": "משנה ביכורים",
+        "en": "Mishnah Bikkurim",
+        "fr": "Michna Bikourim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_chagigah",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_chagigah.json.gz",
+      "bytes": 3786,
+      "sha256": "c405479308d99811878314b77498af4351f24980b045982e8c87743b386ffa80",
+      "title": {
+        "he": "משנה חגיגה",
+        "en": "Mishnah Chagigah",
+        "fr": "Michna Haguiga"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_challah",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_challah.json.gz",
+      "bytes": 5269,
+      "sha256": "32ad8a92f5932c5dd0b52a1c467c5cd68c657f6dbc698b84f52d40e2f2c9345f",
+      "title": {
+        "he": "משנה חלה",
+        "en": "Mishnah Challah",
+        "fr": "Michna Halla"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_chullin",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_chullin.json.gz",
+      "bytes": 12535,
+      "sha256": "6fdedfb5ce2e0eea79228f52fbf8838046be43af6fab3e86581ed4ddb96cf293",
+      "title": {
+        "he": "משנה חולין",
+        "en": "Mishnah Chullin",
+        "fr": "Michna Houlin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_demai",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_demai.json.gz",
+      "bytes": 6385,
+      "sha256": "6f6447db3f8d80fcb6dea966cf6082481b4fea870a90c44e6729d319845fb542",
+      "title": {
+        "he": "משנה דמאי",
+        "en": "Mishnah Demai",
+        "fr": "Michna Demaï"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_eduyot",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_eduyot.json.gz",
+      "bytes": 12586,
+      "sha256": "0c92c7daa3f1f5900482885d49a23c02eab384e95aaa5ff6ea2462dbc891dfc4",
+      "title": {
+        "he": "משנה עדיות",
+        "en": "Mishnah Eduyot",
+        "fr": "Michna Édouyot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_eruvin",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_eruvin.json.gz",
+      "bytes": 11889,
+      "sha256": "7049c3141e4b3aa695a852fd1cf9271a0ea46f20e60d4d5feda9c0df60861fd2",
+      "title": {
+        "he": "משנה עירובין",
+        "en": "Mishnah Eruvin",
+        "fr": "Michna Erouvin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_gittin",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_gittin.json.gz",
+      "bytes": 11935,
+      "sha256": "d22d3beed42165d0f54a36a27ea67367603816d9e5747fc3c330f20bb170a126",
+      "title": {
+        "he": "משנה גיטין",
+        "en": "Mishnah Gittin",
+        "fr": "Michna Guittin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_horayot",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_horayot.json.gz",
+      "bytes": 3321,
+      "sha256": "50ba135f89e117bce1645edf88995219d2363a7dd97a89f0d4a563245d049753",
+      "title": {
+        "he": "משנה הוריות",
+        "en": "Mishnah Horayot",
+        "fr": "Michna Horayot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_kelim",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_kelim.json.gz",
+      "bytes": 31518,
+      "sha256": "2ff760d0ef0157a9d461a8c6aad32d0714306e5d07571a85ef82fc38d0aa1113",
+      "title": {
+        "he": "משנה כלים",
+        "en": "Mishnah Kelim",
+        "fr": "Michna Kelim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_keritot",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_keritot.json.gz",
+      "bytes": 8043,
+      "sha256": "56590b5811da0d4951e10fee7641a4488478572150654511375580b92b4a44cf",
+      "title": {
+        "he": "משנה כריתות",
+        "en": "Mishnah Keritot",
+        "fr": "Michna Keritot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_ketubot",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_ketubot.json.gz",
+      "bytes": 15159,
+      "sha256": "eba917b9a30e5f7fa27a63ea9c361090889eb8bd21609b56de557b6b754982ad",
+      "title": {
+        "he": "משנה כתובות",
+        "en": "Mishnah Ketubot",
+        "fr": "Michna Ketoubot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_kiddushin",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_kiddushin.json.gz",
+      "bytes": 8332,
+      "sha256": "9457a30e1158f0edeabf8c1fef58cf443271b0946beb1f200ab80436ffb11b2a",
+      "title": {
+        "he": "משנה קידושין",
+        "en": "Mishnah Kiddushin",
+        "fr": "Michna Kiddouchin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_kilayim",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_kilayim.json.gz",
+      "bytes": 9416,
+      "sha256": "c3931a6b5f6a86b9222ef4e8766e6a3b7d0529b05b92356ab5e45623eec9033b",
+      "title": {
+        "he": "משנה כלאים",
+        "en": "Mishnah Kilayim",
+        "fr": "Michna Kil'ayim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_kinnim",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_kinnim.json.gz",
+      "bytes": 3044,
+      "sha256": "00add826a33f6d8152378410ea95457ad3f0786a3982b5f690badb767cfb5e8c",
+      "title": {
+        "he": "משנה קינים",
+        "en": "Mishnah Kinnim",
+        "fr": "Michna Kinnim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_maaser_sheni",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_maaser_sheni.json.gz",
+      "bytes": 7881,
+      "sha256": "0d0ff8cce3634ad6d1620aa796bba0926888c41d1380eb8c66d09c28f4aa8eb6",
+      "title": {
+        "he": "משנה מעשר שני",
+        "en": "Mishnah Maaser Sheni",
+        "fr": "Michna Ma'asser Cheni"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_maasrot",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_maasrot.json.gz",
+      "bytes": 5847,
+      "sha256": "db2a34ad6b80b1317c39835895d791d21cecd8f821d6d445a6bd236c0349ab77",
+      "title": {
+        "he": "משנה מעשרות",
+        "en": "Mishnah Maasrot",
+        "fr": "Michna Ma'asserot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_makhshirin",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_makhshirin.json.gz",
+      "bytes": 7050,
+      "sha256": "92718c721f8792f28e9d8b408c8ecc15362a20bed150ff5f667b92a979f49830",
+      "title": {
+        "he": "משנה מכשירין",
+        "en": "Mishnah Makhshirin",
+        "fr": "Michna Makhchirin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_makkot",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_makkot.json.gz",
+      "bytes": 7759,
+      "sha256": "031e45ce177437d0432f78dff26fdb9d42069e91da0ddb21d70ab89022c97131",
+      "title": {
+        "he": "משנה מכות",
+        "en": "Mishnah Makkot",
+        "fr": "Michna Makkot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_megillah",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_megillah.json.gz",
+      "bytes": 5208,
+      "sha256": "8c9036a56c4ea6ccb7c66215d4a6826ede129a6d65e10876003fa7d6f1740010",
+      "title": {
+        "he": "משנה מגילה",
+        "en": "Mishnah Megillah",
+        "fr": "Michna Meguila"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_meilah",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_meilah.json.gz",
+      "bytes": 5549,
+      "sha256": "c4e6746ff9b40fed7b634da02c07abaf38433985a83e02ab762cc08c399ae1ff",
+      "title": {
+        "he": "משנה מעילה",
+        "en": "Mishnah Meilah",
+        "fr": "Michna Me'ila"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_menachot",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_menachot.json.gz",
+      "bytes": 15987,
+      "sha256": "6b1f80ad69cd34420ee03ce4c482e8d328e1e234dea4a596596a587ec7304784",
+      "title": {
+        "he": "משנה מנחות",
+        "en": "Mishnah Menachot",
+        "fr": "Michna Menahot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_middot",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_middot.json.gz",
+      "bytes": 8219,
+      "sha256": "88957744a290bf32fced1f120a481bbdab220a75a9ded03876724c9c143fa543",
+      "title": {
+        "he": "משנה מדות",
+        "en": "Mishnah Middot",
+        "fr": "Michna Middot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_mikvaot",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_mikvaot.json.gz",
+      "bytes": 10161,
+      "sha256": "f46756b2aab1148908201bc7e5926b5118f1b6011d0284ea7130448dcc676c6e",
+      "title": {
+        "he": "משנה מקואות",
+        "en": "Mishnah Mikvaot",
+        "fr": "Michna Mikvaot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_moed_katan",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_moed_katan.json.gz",
+      "bytes": 3471,
+      "sha256": "363beac800d96a9c9b084db40fd9d8d6409f54862ca3929a050cd9cd8386afdd",
+      "title": {
+        "he": "משנה מועד קטן",
+        "en": "Mishnah Moed Katan",
+        "fr": "Michna Moed Katan"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_nazir",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_nazir.json.gz",
+      "bytes": 9500,
+      "sha256": "4272672a8fc427b37013dbcd00bfd86c27f1e6f5ae3662897570f51c64889c63",
+      "title": {
+        "he": "משנה נזיר",
+        "en": "Mishnah Nazir",
+        "fr": "Michna Nazir"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_nedarim",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_nedarim.json.gz",
+      "bytes": 13989,
+      "sha256": "fb74cf5d1098b7b6c6019f2088b4eb1b07eb520ba6a5d80d04c39985836018f8",
+      "title": {
+        "he": "משנה נדרים",
+        "en": "Mishnah Nedarim",
+        "fr": "Michna Nedarim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_negaim",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_negaim.json.gz",
+      "bytes": 15972,
+      "sha256": "2a216cf08473e361f22928b81c8b71abe28bce1b65dc813116c3b86227fef8f9",
+      "title": {
+        "he": "משנה נגעים",
+        "en": "Mishnah Negaim",
+        "fr": "Michna Nega'im"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_niddah",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_niddah.json.gz",
+      "bytes": 10272,
+      "sha256": "0c41a83a093d6ffa377757aa1d8a59b7535dee2ca8e9d7ab5a51ddf89e3034bc",
+      "title": {
+        "he": "משנה נדה",
+        "en": "Mishnah Niddah",
+        "fr": "Michna Nidda"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_oholot",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_oholot.json.gz",
+      "bytes": 16644,
+      "sha256": "5fa4c7fb5a87b51cfc4000a5788756ae6cc659178af45aa34889e42867548547",
+      "title": {
+        "he": "משנה אהלות",
+        "en": "Mishnah Oholot",
+        "fr": "Michna Ohalot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_oktzin",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_oktzin.json.gz",
+      "bytes": 4360,
+      "sha256": "d779310a158923486716b109ad0a3944549405c6349b6bf1c2f3d7cfcac7cbdf",
+      "title": {
+        "he": "משנה עוקצים",
+        "en": "Mishnah Oktzin",
+        "fr": "Michna Oktsin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_orlah",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_orlah.json.gz",
+      "bytes": 3811,
+      "sha256": "20ee08bcab0aa2262eff6bb3fa42db5d647ccec509904ebc256e575f7be127dc",
+      "title": {
+        "he": "משנה ערלה",
+        "en": "Mishnah Orlah",
+        "fr": "Michna Orla"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_parah",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_parah.json.gz",
+      "bytes": 12754,
+      "sha256": "a6a40d88c796211cd5e93eb9730f9f0d5a26bec1918b1551e558e1946ba64fea",
+      "title": {
+        "he": "משנה פרה",
+        "en": "Mishnah Parah",
+        "fr": "Michna Para"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_peah",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_peah.json.gz",
+      "bytes": 8618,
+      "sha256": "61812157eeeeb0c2dcb850542cdea4fec99fcdb06759b6df5967b2f4acc2a13f",
+      "title": {
+        "he": "משנה פאה",
+        "en": "Mishnah Peah",
+        "fr": "Michna Péa"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_pesachim",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_pesachim.json.gz",
+      "bytes": 13004,
+      "sha256": "8a85b621c97e5bcd2c718faaeb0630a643995789b7c7718b4ec0a942a398d363",
+      "title": {
+        "he": "משנה פסחים",
+        "en": "Mishnah Pesachim",
+        "fr": "Michna Pessa'him"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_rosh_hashanah",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_rosh_hashanah.json.gz",
+      "bytes": 6200,
+      "sha256": "2e036de67cf9c0419cfd2b6898a82ea9b06961c324c8ede0888aa8d7a56d6015",
+      "title": {
+        "he": "משנה ראש השנה",
+        "en": "Mishnah Rosh Hashanah",
+        "fr": "Michna Roch Hachana"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_sanhedrin",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_sanhedrin.json.gz",
+      "bytes": 16914,
+      "sha256": "d78cd8f7d7ea9ebce589ce3ec2fab9a7e941522daad31514199f060ec63dc968",
+      "title": {
+        "he": "משנה סנהדרין",
+        "en": "Mishnah Sanhedrin",
+        "fr": "Michna Sanhédrin"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_shabbat",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_shabbat.json.gz",
+      "bytes": 18992,
+      "sha256": "b8e75d9aeb650c61c369136c556ce8416b9cbf35a8a1ff6b221e86d359c0fe2d",
+      "title": {
+        "he": "משנה שבת",
+        "en": "Mishnah Shabbat",
+        "fr": "Michna Chabbat"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_shekalim",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_shekalim.json.gz",
+      "bytes": 8919,
+      "sha256": "a14a3ff42807095986bdb55eb5ef8a37686e23685442e619ad8c96be79f113a2",
+      "title": {
+        "he": "משנה שקלים",
+        "en": "Mishnah Shekalim",
+        "fr": "Michna Chekalim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_sheviit",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_sheviit.json.gz",
+      "bytes": 11003,
+      "sha256": "9f05e2fda797412ef53f9648e8935ef51f15402f80cb04289c4183ce7173ac04",
+      "title": {
+        "he": "משנה שביעית",
+        "en": "Mishnah Sheviit",
+        "fr": "Michna Chevi'it"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_shevuot",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_shevuot.json.gz",
+      "bytes": 9033,
+      "sha256": "49afbc8e889cd509bef394e52f50c41ccaa5a082b9491d43896a4dbbf82ea938",
+      "title": {
+        "he": "משנה שבועות",
+        "en": "Mishnah Shevuot",
+        "fr": "Michna Chevouot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_sotah",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_sotah.json.gz",
+      "bytes": 15162,
+      "sha256": "c264470d225267381c2f870bcc0aa6654256cf09bf67430ca32c5c1d91f6989c",
+      "title": {
+        "he": "משנה סוטה",
+        "en": "Mishnah Sotah",
+        "fr": "Michna Sota"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_sukkah",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_sukkah.json.gz",
+      "bytes": 7858,
+      "sha256": "bce57e92fc4dbec98f619f7b0cb8a5002776de98a57852ee8585ba35e10ba3ef",
+      "title": {
+        "he": "משנה סוכה",
+        "en": "Mishnah Sukkah",
+        "fr": "Michna Soucca"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_taanit",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_taanit.json.gz",
+      "bytes": 4762,
+      "sha256": "768970dd13827fef9a087954cc1df0ae24986a8a6fd6485fb4a57d57ba3283e8",
+      "title": {
+        "he": "משנה תענית",
+        "en": "Mishnah Ta'anit",
+        "fr": "Michna Ta'anit"
+      },
+      "credit": "Mishnah, Vilna (Romm) 1913",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_tahorot",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_tahorot.json.gz",
+      "bytes": 11318,
+      "sha256": "38fc8df346a5933728ec86fb23826776b8498774a0f092bd4184c978dc2279a1",
+      "title": {
+        "he": "משנה טהרות",
+        "en": "Mishnah Tahorot",
+        "fr": "Michna Tahorot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_tamid",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_tamid.json.gz",
+      "bytes": 8361,
+      "sha256": "9255e792e625f23db250f12095544679b384346f8bfe0fbdc79a908e42808dd3",
+      "title": {
+        "he": "משנה תמיד",
+        "en": "Mishnah Tamid",
+        "fr": "Michna Tamid"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_temurah",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_temurah.json.gz",
+      "bytes": 6210,
+      "sha256": "017f090d092cb34c26daf008377bc054309bc999d258e9e435a6faf0ccc778d1",
+      "title": {
+        "he": "משנה תמורה",
+        "en": "Mishnah Temurah",
+        "fr": "Michna Temoura"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_terumot",
+      "work": "mishnah",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_terumot.json.gz",
+      "bytes": 11342,
+      "sha256": "de789db821b8e0d577821be49d29fbf9926a5b856d2a86b96a5a6b51b0809413",
+      "title": {
+        "he": "משנה תרומות",
+        "en": "Mishnah Terumot",
+        "fr": "Michna Terouma"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_tevul_yom",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_tevul_yom.json.gz",
+      "bytes": 3966,
+      "sha256": "044b288b1b13eb823875fab9c426bf16e577595030f2c87bba7a57465e3e7dd5",
+      "title": {
+        "he": "משנה טבול יום",
+        "en": "Mishnah Tevul Yom",
+        "fr": "Michna Tevoul Yom"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_yadayim",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_yadayim.json.gz",
+      "bytes": 5638,
+      "sha256": "14a3e0f4878796bcc8adf560ee80ba8731520a875c045a65ddd33415acf72043",
+      "title": {
+        "he": "משנה ידים",
+        "en": "Mishnah Yadayim",
+        "fr": "Michna Yadayim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_yevamot",
+      "work": "mishnah",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_yevamot.json.gz",
+      "bytes": 17617,
+      "sha256": "29dea658bb579b3a3f951df6eb4c2914ed6a9a8d1903f7a8ed96f7a411687c36",
+      "title": {
+        "he": "משנה יבמות",
+        "en": "Mishnah Yevamot",
+        "fr": "Michna Yevamot"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_yoma",
+      "work": "mishnah",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_yoma.json.gz",
+      "bytes": 9980,
+      "sha256": "799ad6dfd4f86f9738609c9f0c32abc9d3c9df67fb7977951c412070cc67a5eb",
+      "title": {
+        "he": "משנה יומא",
+        "en": "Mishnah Yoma",
+        "fr": "Michna Yoma"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_zavim",
+      "work": "mishnah",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_zavim.json.gz",
+      "bytes": 5235,
+      "sha256": "3f41ad6f48fe4d3930c7777f529407c756c63f14a48802b414da8f4894499786",
+      "title": {
+        "he": "משנה זבים",
+        "en": "Mishnah Zavim",
+        "fr": "Michna Zavim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_zevachim",
+      "work": "mishnah",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_zevachim.json.gz",
+      "bytes": 14164,
+      "sha256": "82fb58b193be94e2cc9ed000c0760546308ea3d9abb5ee21462a3748d5e55fa8",
+      "title": {
+        "he": "משנה זבחים",
+        "en": "Mishnah Zevachim",
+        "fr": "Michna Zevahim"
+      },
+      "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
+      "licence": "Public domain",
+      "min_app": 2
+    },
+    {
       "id": "shulchan_aruch_cm",
       "work": "shulchan_aruch",
       "part": "cm",
