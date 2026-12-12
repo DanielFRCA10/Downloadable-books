@@ -2,6 +2,1122 @@
   "schema": 1,
   "packs": [
     {
+      "id": "bartenura_arakhin",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_arakhin.json.gz",
+      "bytes": 28490,
+      "sha256": "4bef53d5bd6a16f77813b50dde1af5dd495ee88fa477e95a5f612a00d1d3be26",
+      "title": {
+        "he": "ברטנורא על משנה ערכין",
+        "en": "Bartenura on Mishnah Arakhin",
+        "fr": "Bartenura sur Michna Arakhin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_avodah_zarah",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_avodah_zarah.json.gz",
+      "bytes": 21721,
+      "sha256": "3866121af4e32653f4fe683318d0c0e662d0ba35503da50a776f83bb7f90ae2a",
+      "title": {
+        "he": "ברטנורא על משנה עבודה זרה",
+        "en": "Bartenura on Mishnah Avodah Zarah",
+        "fr": "Bartenura sur Michna Avoda Zara"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_bava_batra",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_bava_batra.json.gz",
+      "bytes": 38821,
+      "sha256": "ebc3e3b48f42e960fc71f40ed3ea11f66b31b0818ab0238fa649f7b1f09b2dec",
+      "title": {
+        "he": "ברטנורא על משנה בבא בתרא",
+        "en": "Bartenura on Mishnah Bava Batra",
+        "fr": "Bartenura sur Michna Bava Batra"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_bava_kamma",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_bava_kamma.json.gz",
+      "bytes": 28460,
+      "sha256": "3f8e622cdb884f734713c23be7d6d57f0ba080dc94432132bd8bc7974bc5fe53",
+      "title": {
+        "he": "ברטנורא על משנה בבא קמא",
+        "en": "Bartenura on Mishnah Bava Kamma",
+        "fr": "Bartenura sur Michna Bava Kama"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_bava_metzia",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_bava_metzia.json.gz",
+      "bytes": 38781,
+      "sha256": "e9f44c0c0675f951da04fc920e96f666733ee7924f48613a37e3aa49e2edf630",
+      "title": {
+        "he": "ברטנורא על משנה בבא מציעא",
+        "en": "Bartenura on Mishnah Bava Metzia",
+        "fr": "Bartenura sur Michna Bava Metsia"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_beitzah",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_beitzah.json.gz",
+      "bytes": 19255,
+      "sha256": "effe0e92369500eeef2d023c11ceaf4d8889167bb3d1f96884a9f9ea13850fff",
+      "title": {
+        "he": "ברטנורא על משנה ביצה",
+        "en": "Bartenura on Mishnah Beitzah",
+        "fr": "Bartenura sur Michna Beitsa"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_bekhorot",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_bekhorot.json.gz",
+      "bytes": 40120,
+      "sha256": "dffc4af4fe0cbb5178b67129679c61a4ae42a8376e6fdfb432ad84f3cc8b41f5",
+      "title": {
+        "he": "ברטנורא על משנה בכורות",
+        "en": "Bartenura on Mishnah Bekhorot",
+        "fr": "Bartenura sur Michna Bekhorot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_berakhot",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_berakhot.json.gz",
+      "bytes": 22449,
+      "sha256": "131259f34be3ae8a894a0e86f098cb0fc54cfa0a42d6d9e04e94d18d431dc764",
+      "title": {
+        "he": "ברטנורא על משנה ברכות",
+        "en": "Bartenura on Mishnah Berakhot",
+        "fr": "Bartenura sur Michna Berakhot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_bikkurim",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_bikkurim.json.gz",
+      "bytes": 12891,
+      "sha256": "ce8d1b4c8174124f247ad8d95ea4e5c4fd567df7fc998fca1de19abc9558ba1f",
+      "title": {
+        "he": "ברטנורא על משנה ביכורים",
+        "en": "Bartenura on Mishnah Bikkurim",
+        "fr": "Bartenura sur Michna Bikourim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_chagigah",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_chagigah.json.gz",
+      "bytes": 11651,
+      "sha256": "002f1195cb8c601320a753bda93bf4a8efc82ef14913f133d6f1c9573623b5ba",
+      "title": {
+        "he": "ברטנורא על משנה חגיגה",
+        "en": "Bartenura on Mishnah Chagigah",
+        "fr": "Bartenura sur Michna Haguiga"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_challah",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_challah.json.gz",
+      "bytes": 13881,
+      "sha256": "ddb109de24da9d157276e5cb929b1f55031672b8c1bca6e0960b7d392108f723",
+      "title": {
+        "he": "ברטנורא על משנה חלה",
+        "en": "Bartenura on Mishnah Challah",
+        "fr": "Bartenura sur Michna Halla"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_chullin",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_chullin.json.gz",
+      "bytes": 47093,
+      "sha256": "02aad6f50ae63c71b6a4a32b40de5ba84bf038c3d3d85e5bc3a86cb2c9596caf",
+      "title": {
+        "he": "ברטנורא על משנה חולין",
+        "en": "Bartenura on Mishnah Chullin",
+        "fr": "Bartenura sur Michna Houlin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_demai",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_demai.json.gz",
+      "bytes": 20598,
+      "sha256": "1d39d9332ef09754e06e4e1bcf9d0aa07a56ba0ad95fa94c01c3b5c6cc0d6183",
+      "title": {
+        "he": "ברטנורא על משנה דמאי",
+        "en": "Bartenura on Mishnah Demai",
+        "fr": "Bartenura sur Michna Demaï"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_eduyot",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_eduyot.json.gz",
+      "bytes": 36251,
+      "sha256": "3024472afb9ff5f15d15844a977cbb694a9d48140a7e5696350c639286dd920a",
+      "title": {
+        "he": "ברטנורא על משנה עדיות",
+        "en": "Bartenura on Mishnah Eduyot",
+        "fr": "Bartenura sur Michna Édouyot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_eruvin",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_eruvin.json.gz",
+      "bytes": 45005,
+      "sha256": "1532b03aed3a33076523cffc15a9089166c2c15a171c43e6bca5c9f9b1a12d8d",
+      "title": {
+        "he": "ברטנורא על משנה עירובין",
+        "en": "Bartenura on Mishnah Eruvin",
+        "fr": "Bartenura sur Michna Erouvin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_gittin",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_gittin.json.gz",
+      "bytes": 26863,
+      "sha256": "630d8c40518013835ea2946b8c2724c95c4eb5b23a226e622e0e7ef305fae7de",
+      "title": {
+        "he": "ברטנורא על משנה גיטין",
+        "en": "Bartenura on Mishnah Gittin",
+        "fr": "Bartenura sur Michna Guittin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_horayot",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_horayot.json.gz",
+      "bytes": 8568,
+      "sha256": "cc5ae96b85712cd490e14d246c195077785295799f65ba4495eae015b31432c1",
+      "title": {
+        "he": "ברטנורא על משנה הוריות",
+        "en": "Bartenura on Mishnah Horayot",
+        "fr": "Bartenura sur Michna Horayot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_kelim",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_kelim.json.gz",
+      "bytes": 115566,
+      "sha256": "1802e5391a568f6d38fc3cfefcd59d5d65c150da2d01e70c8d7d2aab7a65cab3",
+      "title": {
+        "he": "ברטנורא על משנה כלים",
+        "en": "Bartenura on Mishnah Kelim",
+        "fr": "Bartenura sur Michna Kelim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_keritot",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_keritot.json.gz",
+      "bytes": 23840,
+      "sha256": "49275725051acc346219a119b979c0f898cc891335717b4b67b55c6e41bcf95d",
+      "title": {
+        "he": "ברטנורא על משנה כריתות",
+        "en": "Bartenura on Mishnah Keritot",
+        "fr": "Bartenura sur Michna Keritot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_ketubot",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_ketubot.json.gz",
+      "bytes": 34257,
+      "sha256": "19ea8917f8da36f8a6fd2c1b75ce2b1586e39bb296b89df3265ba2165451c4c3",
+      "title": {
+        "he": "ברטנורא על משנה כתובות",
+        "en": "Bartenura on Mishnah Ketubot",
+        "fr": "Bartenura sur Michna Ketoubot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_kiddushin",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_kiddushin.json.gz",
+      "bytes": 19022,
+      "sha256": "6aff4ccca755b926050c2685e243d49c067c75336e1e7634ee757b0b1e673489",
+      "title": {
+        "he": "ברטנורא על משנה קידושין",
+        "en": "Bartenura on Mishnah Kiddushin",
+        "fr": "Bartenura sur Michna Kiddouchin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_kilayim",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_kilayim.json.gz",
+      "bytes": 38100,
+      "sha256": "49c120a1581066152aa92ce9687599cc39b3267811adc7c73a9b2ef14626a203",
+      "title": {
+        "he": "ברטנורא על משנה כלאים",
+        "en": "Bartenura on Mishnah Kilayim",
+        "fr": "Bartenura sur Michna Kil'ayim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_kinnim",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_kinnim.json.gz",
+      "bytes": 10558,
+      "sha256": "9cfe4033e062330f9fb14dc18a4d78c2874c1f37359df618fd20c897436fb3db",
+      "title": {
+        "he": "ברטנורא על משנה קינים",
+        "en": "Bartenura on Mishnah Kinnim",
+        "fr": "Bartenura sur Michna Kinnim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_maaser_sheni",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_maaser_sheni.json.gz",
+      "bytes": 19534,
+      "sha256": "f4beed142fdfdc525ac37dfe54c2f0546af6f2b2dc4d0c36a4dddde36b695a0b",
+      "title": {
+        "he": "ברטנורא על משנה מעשר שני",
+        "en": "Bartenura on Mishnah Maaser Sheni",
+        "fr": "Bartenura sur Michna Ma'asser Cheni"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_maasrot",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_maasrot.json.gz",
+      "bytes": 15061,
+      "sha256": "82761c67f62d4280ae66a3acbdea163377265ba4d1aab458eba0b8826b192664",
+      "title": {
+        "he": "ברטנורא על משנה מעשרות",
+        "en": "Bartenura on Mishnah Maasrot",
+        "fr": "Bartenura sur Michna Ma'asserot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_makhshirin",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_makhshirin.json.gz",
+      "bytes": 17194,
+      "sha256": "f83e99b63a144364d646323301ec40804f5b608cdc333ffe7b3d75aff9cc4961",
+      "title": {
+        "he": "ברטנורא על משנה מכשירין",
+        "en": "Bartenura on Mishnah Makhshirin",
+        "fr": "Bartenura sur Michna Makhchirin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_makkot",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_makkot.json.gz",
+      "bytes": 13101,
+      "sha256": "0619cef5ea5aba8196156e3991b639ca1dbf4ed4a4bd1debc6044aa5d77bf286",
+      "title": {
+        "he": "ברטנורא על משנה מכות",
+        "en": "Bartenura on Mishnah Makkot",
+        "fr": "Bartenura sur Michna Makkot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_megillah",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_megillah.json.gz",
+      "bytes": 15395,
+      "sha256": "6ef4e727f4b69485fe26c92443d14e6e29ab37b9df647b907ae52cd93b12c686",
+      "title": {
+        "he": "ברטנורא על משנה מגילה",
+        "en": "Bartenura on Mishnah Megillah",
+        "fr": "Bartenura sur Michna Meguila"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_meilah",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_meilah.json.gz",
+      "bytes": 15604,
+      "sha256": "37a6d96eedbea5d6dfc44c285a73e73cc1d703a1f5a99b8453d31cd5ffb9a390",
+      "title": {
+        "he": "ברטנורא על משנה מעילה",
+        "en": "Bartenura on Mishnah Meilah",
+        "fr": "Bartenura sur Michna Me'ila"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_menachot",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_menachot.json.gz",
+      "bytes": 46190,
+      "sha256": "aba01408744b311421054fc3503659e2ff4ad380d51759ca9e8ea9de7b1ffb1a",
+      "title": {
+        "he": "ברטנורא על משנה מנחות",
+        "en": "Bartenura on Mishnah Menachot",
+        "fr": "Bartenura sur Michna Menahot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_middot",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_middot.json.gz",
+      "bytes": 16554,
+      "sha256": "38ed9a4927fe61665d4dd1724cb77f51ac206ccfea4086b960e1c2feefe49a48",
+      "title": {
+        "he": "ברטנורא על משנה מדות",
+        "en": "Bartenura on Mishnah Middot",
+        "fr": "Bartenura sur Michna Middot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_mikvaot",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_mikvaot.json.gz",
+      "bytes": 26665,
+      "sha256": "0a2c16b8cf513ea529676d3fd8e284f029bdbc432f5a9f5df0d940fa3e8bc7b9",
+      "title": {
+        "he": "ברטנורא על משנה מקואות",
+        "en": "Bartenura on Mishnah Mikvaot",
+        "fr": "Bartenura sur Michna Mikvaot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_moed_katan",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_moed_katan.json.gz",
+      "bytes": 11267,
+      "sha256": "7d0fd420393c606a0f60315a2a790616618a4bea2ef5bde875afacd46e1697bc",
+      "title": {
+        "he": "ברטנורא על משנה מועד קטן",
+        "en": "Bartenura on Mishnah Moed Katan",
+        "fr": "Bartenura sur Michna Moed Katan"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_nazir",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_nazir.json.gz",
+      "bytes": 22819,
+      "sha256": "37abbe3b40fd64e20052bcb8a8ca91007237b8899bc565d159020da18f31852b",
+      "title": {
+        "he": "ברטנורא על משנה נזיר",
+        "en": "Bartenura on Mishnah Nazir",
+        "fr": "Bartenura sur Michna Nazir"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_nedarim",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_nedarim.json.gz",
+      "bytes": 27827,
+      "sha256": "99be6d4494ceb838bf0a27113e96bddc5a9d1671b1c4163d4aebe0e1c9ba7d24",
+      "title": {
+        "he": "ברטנורא על משנה נדרים",
+        "en": "Bartenura on Mishnah Nedarim",
+        "fr": "Bartenura sur Michna Nedarim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_negaim",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_negaim.json.gz",
+      "bytes": 42063,
+      "sha256": "f94252a0b276149838aba3601c2695f5252e8ead55c1eeacefe22cbdbab8020a",
+      "title": {
+        "he": "ברטנורא על משנה נגעים",
+        "en": "Bartenura on Mishnah Negaim",
+        "fr": "Bartenura sur Michna Nega'im"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_niddah",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_niddah.json.gz",
+      "bytes": 34705,
+      "sha256": "045eb6a4c704d27e11d0678b668bde2fcb1dde33919f57ed988b92c5edf5c698",
+      "title": {
+        "he": "ברטנורא על משנה נדה",
+        "en": "Bartenura on Mishnah Niddah",
+        "fr": "Bartenura sur Michna Nidda"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_oholot",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_oholot.json.gz",
+      "bytes": 50774,
+      "sha256": "e022181faecda4981cd97bd621a20c48944d522148b6912967c79e9f1db86422",
+      "title": {
+        "he": "ברטנורא על משנה אהלות",
+        "en": "Bartenura on Mishnah Oholot",
+        "fr": "Bartenura sur Michna Ohalot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_oktzin",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_oktzin.json.gz",
+      "bytes": 12796,
+      "sha256": "b5f9487b61804d7f4339fd620bedd7e0015d42953ad24f9abbdf711610a86097",
+      "title": {
+        "he": "ברטנורא על משנה עוקצים",
+        "en": "Bartenura on Mishnah Oktzin",
+        "fr": "Bartenura sur Michna Oktsin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_orlah",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_orlah.json.gz",
+      "bytes": 10380,
+      "sha256": "9afd0a1c357a744e0723d6b1d500c3cbe92b4d0184b8ade1278017d37ed6eb6d",
+      "title": {
+        "he": "ברטנורא על משנה ערלה",
+        "en": "Bartenura on Mishnah Orlah",
+        "fr": "Bartenura sur Michna Orla"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_parah",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_parah.json.gz",
+      "bytes": 35445,
+      "sha256": "7172bc9038618ca89ee1510ec47c06ff129fbd497c06e916bc4039185dca0dd7",
+      "title": {
+        "he": "ברטנורא על משנה פרה",
+        "en": "Bartenura on Mishnah Parah",
+        "fr": "Bartenura sur Michna Para"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_peah",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_peah.json.gz",
+      "bytes": 25282,
+      "sha256": "2d83a665c70fdace5aa66bcb39037908b248c9c0f8907f28ee8541acd303ae34",
+      "title": {
+        "he": "ברטנורא על משנה פאה",
+        "en": "Bartenura on Mishnah Peah",
+        "fr": "Bartenura sur Michna Péa"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_pesachim",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_pesachim.json.gz",
+      "bytes": 38466,
+      "sha256": "a896087bb3da368dca0333fcab9d3ddafd9763eeea04ea1518464910a0c28e9f",
+      "title": {
+        "he": "ברטנורא על משנה פסחים",
+        "en": "Bartenura on Mishnah Pesachim",
+        "fr": "Bartenura sur Michna Pessa'him"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_rosh_hashanah",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_rosh_hashanah.json.gz",
+      "bytes": 13950,
+      "sha256": "fe465901544485844445c582a8e9fcac3ffaf53bab2422fccb36734db14a2bce",
+      "title": {
+        "he": "ברטנורא על משנה ראש השנה",
+        "en": "Bartenura on Mishnah Rosh Hashanah",
+        "fr": "Bartenura sur Michna Roch Hachana"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_sanhedrin",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_sanhedrin.json.gz",
+      "bytes": 32386,
+      "sha256": "4fcbc38b2a7038d0018dd51d1de5e26b1ebe2a5a134e64bc04124e293360b547",
+      "title": {
+        "he": "ברטנורא על משנה סנהדרין",
+        "en": "Bartenura on Mishnah Sanhedrin",
+        "fr": "Bartenura sur Michna Sanhédrin"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_shabbat",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_shabbat.json.gz",
+      "bytes": 68101,
+      "sha256": "18ae112fe8c1a8620b10eac1b896a8e373c8aadfdc44632b71b9235fc2046586",
+      "title": {
+        "he": "ברטנורא על משנה שבת",
+        "en": "Bartenura on Mishnah Shabbat",
+        "fr": "Bartenura sur Michna Chabbat"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_shekalim",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_shekalim.json.gz",
+      "bytes": 28175,
+      "sha256": "37962354616d78287a9ff4edaa942a505e0d1bdb0ace461deb8a258cb2465af8",
+      "title": {
+        "he": "ברטנורא על משנה שקלים",
+        "en": "Bartenura on Mishnah Shekalim",
+        "fr": "Bartenura sur Michna Chekalim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_sheviit",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_sheviit.json.gz",
+      "bytes": 31989,
+      "sha256": "8ca6cf14f55f41c11133b160142c88b532e2612b29ad8717b081f78e91dd7daf",
+      "title": {
+        "he": "ברטנורא על משנה שביעית",
+        "en": "Bartenura on Mishnah Sheviit",
+        "fr": "Bartenura sur Michna Chevi'it"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_shevuot",
+      "work": "bartenura",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_shevuot.json.gz",
+      "bytes": 20544,
+      "sha256": "369062023334384d6d04e817f0874e3fe9015e2c2090e3eb66dbed574dd46179",
+      "title": {
+        "he": "ברטנורא על משנה שבועות",
+        "en": "Bartenura on Mishnah Shevuot",
+        "fr": "Bartenura sur Michna Chevouot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_sotah",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_sotah.json.gz",
+      "bytes": 24279,
+      "sha256": "0177463e8ed885ea38faa4245e2dd5780c6167f4022579bd667fd29fd6e40979",
+      "title": {
+        "he": "ברטנורא על משנה סוטה",
+        "en": "Bartenura on Mishnah Sotah",
+        "fr": "Bartenura sur Michna Sota"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_sukkah",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_sukkah.json.gz",
+      "bytes": 20120,
+      "sha256": "be489c173c143542b125e5afae9b2dedb8af6fb891a72d9e061097d64b923b3b",
+      "title": {
+        "he": "ברטנורא על משנה סוכה",
+        "en": "Bartenura on Mishnah Sukkah",
+        "fr": "Bartenura sur Michna Soucca"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_taanit",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_taanit.json.gz",
+      "bytes": 11604,
+      "sha256": "0b8e00f931bb38841df468b7026b8e074435a5004e72ff5c1d033422106e9542",
+      "title": {
+        "he": "ברטנורא על משנה תענית",
+        "en": "Bartenura on Mishnah Taanit",
+        "fr": "Bartenura sur Michna Ta'anit"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_tahorot",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_tahorot.json.gz",
+      "bytes": 32137,
+      "sha256": "488c7ef43ba57a5981a9e9f6926af5ce5d186f95748fdbd81410ef5a59c8aa84",
+      "title": {
+        "he": "ברטנורא על משנה טהרות",
+        "en": "Bartenura on Mishnah Tahorot",
+        "fr": "Bartenura sur Michna Tahorot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_tamid",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_tamid.json.gz",
+      "bytes": 19312,
+      "sha256": "b73ac96b803f02ae3df65486c04de7a2abd79b4c892a94d66e3312bbdb98f21a",
+      "title": {
+        "he": "ברטנורא על משנה תמיד",
+        "en": "Bartenura on Mishnah Tamid",
+        "fr": "Bartenura sur Michna Tamid"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_temurah",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_temurah.json.gz",
+      "bytes": 18632,
+      "sha256": "5ffd8a26e99485de10feaca50a18234d975204bfbcc570733903cdbc296d6bca",
+      "title": {
+        "he": "ברטנורא על משנה תמורה",
+        "en": "Bartenura on Mishnah Temurah",
+        "fr": "Bartenura sur Michna Temoura"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_terumot",
+      "work": "bartenura",
+      "part": "zeraim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_terumot.json.gz",
+      "bytes": 31028,
+      "sha256": "3eb778d59905152f57bd1e0c08e1fbbbf00a263deddcf2161e03406bdbf353f7",
+      "title": {
+        "he": "ברטנורא על משנה תרומות",
+        "en": "Bartenura on Mishnah Terumot",
+        "fr": "Bartenura sur Michna Terouma"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_tevul_yom",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_tevul_yom.json.gz",
+      "bytes": 9804,
+      "sha256": "bd7fcf8b74cb9c0b46935f03f4d263f12c06084c08229364e7d2ea942d2303a0",
+      "title": {
+        "he": "ברטנורא על משנה טבול יום",
+        "en": "Bartenura on Mishnah Tevul Yom",
+        "fr": "Bartenura sur Michna Tevoul Yom"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_yadayim",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_yadayim.json.gz",
+      "bytes": 10183,
+      "sha256": "7da9e62d4a304a8d268ca049e86c942fa4036b5010a02563cfc433dd0b8c319c",
+      "title": {
+        "he": "ברטנורא על משנה ידים",
+        "en": "Bartenura on Mishnah Yadayim",
+        "fr": "Bartenura sur Michna Yadayim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_yevamot",
+      "work": "bartenura",
+      "part": "nashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_yevamot.json.gz",
+      "bytes": 37562,
+      "sha256": "e72317c05fb3d97a81ea53209d858737165e90adb69545e910a4b9a633cd9954",
+      "title": {
+        "he": "ברטנורא על משנה יבמות",
+        "en": "Bartenura on Mishnah Yevamot",
+        "fr": "Bartenura sur Michna Yevamot"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_yoma",
+      "work": "bartenura",
+      "part": "moed",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_yoma.json.gz",
+      "bytes": 22853,
+      "sha256": "81ffc9a4d7fc60e715494959aac87821f5a27fbeb8ff6804a52b7f42daf9e7f3",
+      "title": {
+        "he": "ברטנורא על משנה יומא",
+        "en": "Bartenura on Mishnah Yoma",
+        "fr": "Bartenura sur Michna Yoma"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_zavim",
+      "work": "bartenura",
+      "part": "tahorot",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_zavim.json.gz",
+      "bytes": 16068,
+      "sha256": "2db805735b180b8c27355e5bf46e8b88ca3802dd812bc06ff85cb8382068a87b",
+      "title": {
+        "he": "ברטנורא על משנה זבים",
+        "en": "Bartenura on Mishnah Zavim",
+        "fr": "Bartenura sur Michna Zavim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
+      "id": "bartenura_zevachim",
+      "work": "bartenura",
+      "part": "kodashim",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/bartenura_zevachim.json.gz",
+      "bytes": 46553,
+      "sha256": "d428866cd10fd05009616d8383f2277f1c5b048dafea5181b1cc56c7ce209b81",
+      "title": {
+        "he": "ברטנורא על משנה זבחים",
+        "en": "Bartenura on Mishnah Zevachim",
+        "fr": "Bartenura sur Michna Zevahim"
+      },
+      "credit": "Bartenura on the Mishnah, Torat Emet (with vowels)",
+      "licence": "Torat Emet (licence not declared in the export)",
+      "min_app": 2
+    },
+    {
       "id": "mishnah_arakhin",
       "work": "mishnah",
       "part": "kodashim",
@@ -35,6 +1151,24 @@
       },
       "credit": "Mishnah, Kaufmann manuscript, ed. Dan Be'eri",
       "licence": "CC BY-SA 3.0",
+      "min_app": 2
+    },
+    {
+      "id": "mishnah_avot",
+      "work": "mishnah",
+      "part": "nezikin",
+      "version": 1,
+      "schema": 2,
+      "file": "packs/mishnah_avot.json.gz",
+      "bytes": 16304,
+      "sha256": "f0e170cb38bc2987070860e6d62350f134b53fc1f6a66dfc8b8160ccadf35b7d",
+      "title": {
+        "he": "משנה אבות",
+        "en": "Mishnah Avot (Pirkei Avot)",
+        "fr": "Michna Avot (Pirké Avot)"
+      },
+      "credit": "Mishnah, Torat Emet (with vowels)",
+      "licence": "CC BY-NC",
       "min_app": 2
     },
     {
