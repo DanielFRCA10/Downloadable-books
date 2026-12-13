@@ -1118,14 +1118,32 @@
       "min_app": 2
     },
     {
-      "id": "chafetz_chaim_torah",
-      "work": "chafetz_chaim_torah",
+      "id": "chafetz_chaim_neviim",
+      "work": "chafetz_chaim_neviim",
       "part": null,
       "version": 1,
       "schema": 2,
+      "file": "packs/chafetz_chaim_neviim.json.gz",
+      "bytes": 101821,
+      "sha256": "cd7e3a48984aca7967ad91157a09892889809e2f8e807b9689ab4e5de0cba7ea",
+      "title": {
+        "he": "חפץ חיים על נביאים וכתובים (טיוטה)",
+        "en": "Chafetz Chaim on Nevi'im and Ketuvim (draft)",
+        "fr": "Haféts Haïm sur les Prophètes et les Hagiographes (brouillon)"
+      },
+      "credit": "Chafetz Chaim on Nevi'im and Ketuvim, collected by R. Shmuel Charlap (Jerusalem 1959)",
+      "licence": "Printed notice: all rights reserved; used by owner decision, draft",
+      "min_app": 2
+    },
+    {
+      "id": "chafetz_chaim_torah",
+      "work": "chafetz_chaim_torah",
+      "part": null,
+      "version": 2,
+      "schema": 2,
       "file": "packs/chafetz_chaim_torah.json.gz",
-      "bytes": 208735,
-      "sha256": "6e20561be69761bc94c665c9c1602af37aead2c4d24b1f9b425a3641b34eb8fb",
+      "bytes": 208876,
+      "sha256": "5c79cfa5bd30ad64c2a899768e28ee514787b2daccc7bd977e6fc30e3ed25f98",
       "title": {
         "he": "חפץ חיים על התורה (טיוטה)",
         "en": "Chafetz Chaim on the Torah (draft)",
