@@ -1118,6 +1118,24 @@
       "min_app": 2
     },
     {
+      "id": "chafetz_chaim_torah",
+      "work": "chafetz_chaim_torah",
+      "part": null,
+      "version": 1,
+      "schema": 2,
+      "file": "packs/chafetz_chaim_torah.json.gz",
+      "bytes": 208735,
+      "sha256": "6e20561be69761bc94c665c9c1602af37aead2c4d24b1f9b425a3641b34eb8fb",
+      "title": {
+        "he": "חפץ חיים על התורה (טיוטה)",
+        "en": "Chafetz Chaim on the Torah (draft)",
+        "fr": "Haféts Haïm sur la Torah (brouillon)"
+      },
+      "credit": "Chafetz Chaim on the Torah, collected by R. Shmuel Greineman (New York 1943)",
+      "licence": "Printed notice: (c) 1943 R. S. Greineman, the collector; used by owner decision, draft",
+      "min_app": 2
+    },
+    {
       "id": "mishnah_arakhin",
       "work": "mishnah",
       "part": "kodashim",
