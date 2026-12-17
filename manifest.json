@@ -2438,6 +2438,132 @@
       "licence": "CC BY-NC",
       "min_app": 2,
       "variant": "nikud"
+    },
+    {
+      "id": "sac_oc_taz",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_taz.json.gz",
+      "bytes": 931050,
+      "sha256": "a57b5340e7446ddfaf1df0ec2711e2283ad6454ae386fd2476a87489e1a45422",
+      "title": {
+        "he": "ט\"ז על שולחן ערוך – אורח חיים",
+        "en": "Taz on Shulchan Aruch – Orach Chayim",
+        "fr": "Taz sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Turei Zahav on the Shulchan Aruch, Sefaria edition (Lemberg 1893)",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_magen_avraham",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_magen_avraham.json.gz",
+      "bytes": 805107,
+      "sha256": "3f33a33fa45398fa04ee9f89c963419354ebc9918851c720fe87d123b12f9b3f",
+      "title": {
+        "he": "מגן אברהם על שולחן ערוך – אורח חיים",
+        "en": "Magen Avraham on Shulchan Aruch – Orach Chayim",
+        "fr": "Maguen Avraham sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Magen Avraham on the Shulchan Aruch, Sefaria edition (Maginei Eretz, Lemberg 1893)",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_mishnah_berurah",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_mishnah_berurah.json.gz",
+      "bytes": 1635890,
+      "sha256": "1bf9ca079072bfef14657dc9a2529037bbdfaded4a43fc04ae55185f03063775",
+      "title": {
+        "he": "משנה ברורה על שולחן ערוך – אורח חיים",
+        "en": "Mishnah Berurah on Shulchan Aruch – Orach Chayim",
+        "fr": "Michna Broura sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Mishnah Berurah, Sefaria edition (texts of tora.ws, eu5 and Hebrew Wikisource)",
+      "licence": "Public Domain for 74% of the text; the rest: licence not declared, used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_taz",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_taz.json.gz",
+      "bytes": 901760,
+      "sha256": "290657388a42c486a710d1520f9422c3abffa482eac8526a47bb812c69f18618",
+      "title": {
+        "he": "ט\"ז על שולחן ערוך – יורה דעה",
+        "en": "Taz on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Taz sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Turei Zahav on the Shulchan Aruch, Sefaria edition (Lemberg 1888)",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_shach",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_shach.json.gz",
+      "bytes": 969231,
+      "sha256": "d38602e522072c8792126b7bffd3d886ae0fb6d2ce2e948f53935b2e50810f07",
+      "title": {
+        "he": "ש\"ך על שולחן ערוך – יורה דעה",
+        "en": "Shach on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Chakh sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Siftei Kohen (Shach) on the Shulchan Aruch, Sefaria edition (Lemberg 1888)",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_shach",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_shach.json.gz",
+      "bytes": 1533677,
+      "sha256": "e97b5b2aa9c136c6b9201425b1b7cafe10aae86c5e10fc14d4717eb7e6086689",
+      "title": {
+        "he": "ש\"ך על שולחן ערוך – חושן משפט",
+        "en": "Shach on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Chakh sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Siftei Kohen (Shach) on the Shulchan Aruch, Sefaria edition (Lemberg 1898)",
+      "licence": "Public Domain",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_taz",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_taz.json.gz",
+      "bytes": 522692,
+      "sha256": "c68600fdb898e5fbbc31aaa9cb4dd042520eaed8f75947fa249b7c108e943a84",
+      "title": {
+        "he": "ט\"ז על שולחן ערוך – אבן העזר",
+        "en": "Taz on Shulchan Aruch – Even HaEzer",
+        "fr": "Taz sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Turei Zahav on the Shulchan Aruch, Sefaria edition (Lemberg 1886)",
+      "licence": "Public Domain",
+      "min_app": 2
     }
   ]
 }

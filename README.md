@@ -9,3 +9,5 @@ Layout: `manifest.json` lists every pack (id, work, part, version, size, sha256,
 Two versions of every part: the Lemberg edition (public domain, with commentator anchors) and the vowelled Torat Emet text (`_nikud`, CC BY-NC, no anchors). `variant` in the manifest tells them apart; the app lets the user choose.
 
 Status: first packs added, 8 Dec 2026: the four parts of the Shulchan Aruch (Orach Chayim, Yoreh De'ah, Even HaEzer, Choshen Mishpat; public-domain Lemberg editions with the Rema's glosses kept separate). They need app version 2 or later, which has the Shulchan Aruch reader (not yet released).
+
+Added 17 Dec 2026: commentaries on the Shulchan Aruch (work `sa_commentary`): Taz, Magen Avraham and Mishnah Berurah on Orach Chayim, Taz and Shach on Yoreh De'ah, Shach on Choshen Mishpat, Taz on Even HaEzer. Each comment is tied to its seif (`v`). Comments that could not be tied with certainty are left out.
