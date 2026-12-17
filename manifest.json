@@ -2564,6 +2564,1410 @@
       "credit": "Turei Zahav on the Shulchan Aruch, Sefaria edition (Lemberg 1886)",
       "licence": "Public Domain",
       "min_app": 2
+    },
+    {
+      "id": "tur_oc",
+      "work": "tur",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/tur_oc.json.gz",
+      "bytes": 415302,
+      "sha256": "76c482dd0fb279fd7f619af09fbf1e2de04f9e03bf287e1152daef97489e29b7",
+      "title": {
+        "he": "טור – אורח חיים",
+        "en": "Tur – Orach Chayim",
+        "fr": "Tour – Orah Haïm"
+      },
+      "credit": "Tur, Sefaria edition (Vilna 1923; texts of Sefaria and Hebrew Wikisource)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "tur_yd",
+      "work": "tur",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/tur_yd.json.gz",
+      "bytes": 348164,
+      "sha256": "31c647e2ccd473ceec0d3669169a6c4c738b3eb9f9b703e736bc83e8618c5044",
+      "title": {
+        "he": "טור – יורה דעה",
+        "en": "Tur – Yoreh De'ah",
+        "fr": "Tour – Yoré Déa"
+      },
+      "credit": "Tur, Sefaria edition (Vilna 1923; texts of Sefaria and Hebrew Wikisource)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "tur_eh",
+      "work": "tur",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/tur_eh.json.gz",
+      "bytes": 222095,
+      "sha256": "f3ee411aec029f6a00d4f3e94190cbda45038f0b0410af1d780aa325c17e1733",
+      "title": {
+        "he": "טור – אבן העזר",
+        "en": "Tur – Even HaEzer",
+        "fr": "Tour – Even Haézer"
+      },
+      "credit": "Tur, Sefaria edition (Vilna 1923; texts of Sefaria and Hebrew Wikisource)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "tur_cm",
+      "work": "tur",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/tur_cm.json.gz",
+      "bytes": 576215,
+      "sha256": "9e862ce6d63ca62d26c8e55e4d1e9429f4515fe0a05d6ff94140c32bb83a8f41",
+      "title": {
+        "he": "טור – חושן משפט",
+        "en": "Tur – Choshen Mishpat",
+        "fr": "Tour – Hochen Michpat"
+      },
+      "credit": "Tur, Sefaria edition (Vilna 1923; texts of Sefaria and Hebrew Wikisource)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_ateret_zekenim",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_ateret_zekenim.json.gz",
+      "bytes": 153693,
+      "sha256": "fb0782e74a2186013f6ec88393e99195c88a4cd6a1338d024ff66d0147d24ec9",
+      "title": {
+        "he": "עטרת זקנים על שולחן ערוך – אורח חיים",
+        "en": "Ateret Zekenim on Shulchan Aruch – Orach Chayim",
+        "fr": "Ateret Zekenim sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Ateret Zekenim: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_ba_er_hetev",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_ba_er_hetev.json.gz",
+      "bytes": 766639,
+      "sha256": "d09df312a50f2f9c7cf6bf0604d52dc92ffd555a06ae6363fe4b45dc36d37cd0",
+      "title": {
+        "he": "באר היטב חשן משפט על שולחן ערוך – חושן משפט",
+        "en": "Ba'er Hetev on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Ba'er Hetev sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Ba'er Hetev: Torat Emet 357 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_ba_er_hetev",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_ba_er_hetev.json.gz",
+      "bytes": 248274,
+      "sha256": "aeed1e1cd09e47192e2430e520e8c8b550f6093f9e68314d2c503d5ceaf0f0f3",
+      "title": {
+        "he": "באר היטב אבן העזר על שולחן ערוך – אבן העזר",
+        "en": "Ba'er Hetev on Shulchan Aruch – Even HaEzer",
+        "fr": "Ba'er Hetev sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Ba'er Hetev: Torat Emet 357 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_ba_er_hetev",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_ba_er_hetev.json.gz",
+      "bytes": 527794,
+      "sha256": "1581a628bcc6fabe581693033e64877d03449ebcd32e563156d3ec13ffddd035",
+      "title": {
+        "he": "באר היטב אורח חיים על שולחן ערוך – אורח חיים",
+        "en": "Ba'er Hetev on Shulchan Aruch – Orach Chayim",
+        "fr": "Ba'er Hetev sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Ba'er Hetev: Torat Emet 357 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_ba_er_hetev",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_ba_er_hetev.json.gz",
+      "bytes": 559972,
+      "sha256": "0daa67923c219dfcd55eb1d55bf2f53878d5ef851fccc7c7f1ef1464e37ba9b6",
+      "title": {
+        "he": "באר היטב יורה דעה על שולחן ערוך – יורה דעה",
+        "en": "Ba'er Hetev on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Ba'er Hetev sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Ba'er Hetev: Torat Emet 357 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_be_er_hagolah",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_be_er_hagolah.json.gz",
+      "bytes": 431490,
+      "sha256": "d960aa12fe45267c2adc6937ce5a96fc23d611cfd599cbaf53e30cad85ada7fa",
+      "title": {
+        "he": "באר הגולה על שולחן ערוך – חושן משפט",
+        "en": "Be'er HaGolah on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Be'er HaGolah sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Be'er HaGolah: Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_be_er_hagolah",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_be_er_hagolah.json.gz",
+      "bytes": 109262,
+      "sha256": "59215b396d510c110e7d33cdcaafea30744e1f749f0e3c4501ff15edad8c201a",
+      "title": {
+        "he": "באר הגולה על שולחן ערוך – אבן העזר",
+        "en": "Be'er HaGolah on Shulchan Aruch – Even HaEzer",
+        "fr": "Be'er HaGolah sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Be'er HaGolah: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_be_er_hagolah",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_be_er_hagolah.json.gz",
+      "bytes": 97588,
+      "sha256": "2c25fcc8ff02672b9ae2441454be48abd0ca3124250504f094f6dca4a533ba08",
+      "title": {
+        "he": "באר הגולה על שולחן ערוך – אורח חיים",
+        "en": "Be'er HaGolah on Shulchan Aruch – Orach Chayim",
+        "fr": "Be'er HaGolah sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Be'er HaGolah: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_be_er_hagolah",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_be_er_hagolah.json.gz",
+      "bytes": 198040,
+      "sha256": "b565ddb6b6dfdf928681e77d3d6e3355c2ba8c0960281c4e44b01340323d87c8",
+      "title": {
+        "he": "באר הגולה על שולחן ערוך – יורה דעה",
+        "en": "Be'er HaGolah on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Be'er HaGolah sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Be'er HaGolah: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_beit_meir",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_beit_meir.json.gz",
+      "bytes": 1096136,
+      "sha256": "497c8b9268e1b66bff584cd2a119859e0f92708169209c026bd4fbc0aa537558",
+      "title": {
+        "he": "בית מאיר על שולחן ערוך – אבן העזר",
+        "en": "Beit Meir on Shulchan Aruch – Even HaEzer",
+        "fr": "Beit Meir sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Beit Meir: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_beit_shmuel",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_beit_shmuel.json.gz",
+      "bytes": 592573,
+      "sha256": "ae4c2ed1230f40f945e761fe4fc52d4f49fbc9435f0651fb6deb0844a88f021d",
+      "title": {
+        "he": "בית שמואל על שולחן ערוך – אבן העזר",
+        "en": "Beit Shmuel on Shulchan Aruch – Even HaEzer",
+        "fr": "Beit Shmuel sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Beit Shmuel: Vilna, 1876 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_beur_hagra",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_beur_hagra.json.gz",
+      "bytes": 621506,
+      "sha256": "5013c0b552c66c0f919f99e9417b2bdd1e6336c1495aa55cf16970e1e9fb1254",
+      "title": {
+        "he": "ביאור הגר\"א על שולחן ערוך – חושן משפט",
+        "en": "Beur HaGra on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Beur HaGra sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Beur HaGra: Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_beur_hagra",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_beur_hagra.json.gz",
+      "bytes": 306364,
+      "sha256": "1b1fc88b69f40a0607c2575e8f444d55d7e031d5b8c24cd397c40e5b7580fecd",
+      "title": {
+        "he": "ביאור הגר\"א על שולחן ערוך – אבן העזר",
+        "en": "Beur HaGra on Shulchan Aruch – Even HaEzer",
+        "fr": "Beur HaGra sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Beur HaGra: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_beur_hagra",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_beur_hagra.json.gz",
+      "bytes": 629689,
+      "sha256": "e0ad0fa1b8bb993cadc0d08b7243a30f131d885fcd1ce9fd4ae8febac09f44e8",
+      "title": {
+        "he": "ביאור הגר\"א על שולחן ערוך – אורח חיים",
+        "en": "Beur HaGra on Shulchan Aruch – Orach Chayim",
+        "fr": "Beur HaGra sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Beur HaGra: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_beur_hagra",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_beur_hagra.json.gz",
+      "bytes": 558334,
+      "sha256": "4e94822a57c25d5bab689b63f5c3f497418d176379ab4efbf665feedb43dc016",
+      "title": {
+        "he": "ביאור הגר\"א על שולחן ערוך – יורה דעה",
+        "en": "Beur HaGra on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Beur HaGra sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Beur HaGra: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_biur_halacha",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_biur_halacha.json.gz",
+      "bytes": 987172,
+      "sha256": "f1e14b76661d6254b6dae98d01c0b727f95d1ad7eb49769c41639f808f50deb0",
+      "title": {
+        "he": "ביאור הלכה על שולחן ערוך – אורח חיים",
+        "en": "Biur Halacha on Shulchan Aruch – Orach Chayim",
+        "fr": "Biur Halacha sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Biur Halacha: Biur Halacha (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_chatam_sofer",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_chatam_sofer.json.gz",
+      "bytes": 21259,
+      "sha256": "6b13aabeda6b3c82d2bd7f61028a30eeb3aaea602c4845f5d9f052c5887241e8",
+      "title": {
+        "he": "חתם סופר על שולחן ערוך – חושן משפט",
+        "en": "Chatam Sofer on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Chatam Sofer sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Chatam Sofer: Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_chatam_sofer",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_chatam_sofer.json.gz",
+      "bytes": 101267,
+      "sha256": "6b6139c0fd033d64a35276248c302256fdb5245589dcb5c511a9d645423c5f3f",
+      "title": {
+        "he": "חתם סופר על שולחן ערוך – אורח חיים",
+        "en": "Chatam Sofer on Shulchan Aruch – Orach Chayim",
+        "fr": "Chatam Sofer sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Chatam Sofer: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_chelkat_mechokek",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_chelkat_mechokek.json.gz",
+      "bytes": 342829,
+      "sha256": "e16e79ddbd8b90bed69e1ba96388e034370d4bc8c10203bd9b2e19ad2fbef3de",
+      "title": {
+        "he": "חלקת מחוקק על שולחן ערוך – אבן העזר",
+        "en": "Chelkat Mechokek on Shulchan Aruch – Even HaEzer",
+        "fr": "Chelkat Mechokek sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Chelkat Mechokek: Vilna, 1876 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_chiddushei_hilkhot_niddah",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_chiddushei_hilkhot_niddah.json.gz",
+      "bytes": 115434,
+      "sha256": "2c420729fc9f5a7a1c35492cb0df7303b7b3732d65eb865d5aa31185231626e9",
+      "title": {
+        "he": "חדושי הלכות נדה על שולחן ערוך – יורה דעה",
+        "en": "Chiddushei Hilkhot Niddah on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Chiddushei Hilkhot Niddah sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Chiddushei Hilkhot Niddah: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_chok_yaakov",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_chok_yaakov.json.gz",
+      "bytes": 209649,
+      "sha256": "881de6f7fd2f7c034d3919e0d74660d7df53ce696b45aef7cf26f4777aa20c62",
+      "title": {
+        "he": "חק יעקב על שולחן ערוך – אורח חיים",
+        "en": "Chok Yaakov on Shulchan Aruch – Orach Chayim",
+        "fr": "Chok Yaakov sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Chok Yaakov: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_chokhmat_shlomo",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_chokhmat_shlomo.json.gz",
+      "bytes": 213340,
+      "sha256": "61add7d526cd7fe39f4a0627ec1e90d91ac2fe32c93aa281124805a7ae2cd479",
+      "title": {
+        "he": "חכמת שלמה על שולחן ערוך – חושן משפט",
+        "en": "Chokhmat Shlomo on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Chokhmat Shlomo sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Chokhmat Shlomo: Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_chokhmat_shlomo",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_chokhmat_shlomo.json.gz",
+      "bytes": 167037,
+      "sha256": "e0ff9150a32db950e0dca9cc1f49215b4302e77a6504ca2602bdf1de56a70d09",
+      "title": {
+        "he": "חכמת שלמה על שולחן ערוך – אבן העזר",
+        "en": "Chokhmat Shlomo on Shulchan Aruch – Even HaEzer",
+        "fr": "Chokhmat Shlomo sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Chokhmat Shlomo: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_chokhmat_shlomo",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_chokhmat_shlomo.json.gz",
+      "bytes": 461905,
+      "sha256": "8f8b920d55bb3d0d83a63f52e7e2dd548636e496b3b3e596b97c320f2415ee17",
+      "title": {
+        "he": "חכמת שלמה על שולחן ערוך – אורח חיים",
+        "en": "Chokhmat Shlomo on Shulchan Aruch – Orach Chayim",
+        "fr": "Chokhmat Shlomo sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Chokhmat Shlomo: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_dagul_merevava",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_dagul_merevava.json.gz",
+      "bytes": 31178,
+      "sha256": "faa3ce29cd7948c7ac7dbf01680719bfa3f3f466acf14ba723bc844a29b0b4f8",
+      "title": {
+        "he": "דגול מרבבה על שולחן ערוך – אורח חיים",
+        "en": "Dagul MeRevava on Shulchan Aruch – Orach Chayim",
+        "fr": "Dagul MeRevava sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Dagul MeRevava: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_eliyah_rabbah",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_eliyah_rabbah.json.gz",
+      "bytes": 1372763,
+      "sha256": "bdbfbe85d52990486f5635082dfc58f229b8a7b355c7ef9dadbe4d0abcd76641",
+      "title": {
+        "he": "אליה רבה על שולחן ערוך – אורח חיים",
+        "en": "Eliyah Rabbah on Shulchan Aruch – Orach Chayim",
+        "fr": "Eliyah Rabbah sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Eliyah Rabbah: Eliya Rabba, Sulzbach 1757 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_eshel_avraham",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_eshel_avraham.json.gz",
+      "bytes": 53468,
+      "sha256": "7702cb2eb318cd1b09aa14d103180d4157f88eab2eddf593b001766a37e9641d",
+      "title": {
+        "he": "אשל אברהם על שולחן ערוך – אורח חיים",
+        "en": "Eshel Avraham on Shulchan Aruch – Orach Chayim",
+        "fr": "Eshel Avraham sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Eshel Avraham: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_ezer_mikodesh",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_ezer_mikodesh.json.gz",
+      "bytes": 97511,
+      "sha256": "54ea70d1decf64538ac45f6faa3ffc47ff7e4842f33a670c610f5fde2effe46a",
+      "title": {
+        "he": "עזר מקודש על שולחן ערוך – אבן העזר",
+        "en": "Ezer MiKodesh on Shulchan Aruch – Even HaEzer",
+        "fr": "Ezer MiKodesh sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Ezer MiKodesh: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_haggahot_imrei_barukh",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_haggahot_imrei_barukh.json.gz",
+      "bytes": 85481,
+      "sha256": "c00ad09a93141e7582935d9c59a736f8bac992c314b61fc2b7dd8d508bf4ae74",
+      "title": {
+        "he": "הגהות אמרי ברוך על שולחן ערוך – חושן משפט",
+        "en": "Haggahot Imrei Barukh on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Haggahot Imrei Barukh sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Haggahot Imrei Barukh: Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_kaf_hachayim",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_kaf_hachayim.json.gz",
+      "bytes": 4478292,
+      "sha256": "40ec15bf4437d9134f01ccf143bdecc2b8a1e4568d58188474458c25e7138119",
+      "title": {
+        "he": "כף החיים על שולחן ערוך – אורח חיים",
+        "en": "Kaf HaChayim on Shulchan Aruch – Orach Chayim",
+        "fr": "Kaf HaChayim sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Kaf HaChayim: Kaf Hachayim, Orach Chayim vol. I-IV, Jerusalem 1910-1933; Kaf Hachayim, Orach Chayim vol. V-VIII, Jerusalem 1910-1933; Kol Yaakov References (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_kaf_hachayim",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_kaf_hachayim.json.gz",
+      "bytes": 1208791,
+      "sha256": "e0c9bcc7a805a698438c36a0495ec9be185b19cf91df6fe57518e12a403a638b",
+      "title": {
+        "he": "כף החיים על שולחן ערוך – יורה דעה",
+        "en": "Kaf HaChayim on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Kaf HaChayim sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Kaf HaChayim: Kaf Hachayim, Yoreh Deah, Jerusalem 1936-1957; Kol Yaakov References (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_kereti",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_kereti.json.gz",
+      "bytes": 114455,
+      "sha256": "0c147f370bc88910214db5c374f5679eac8b7000f723bda4745bfb256744121c",
+      "title": {
+        "he": "כרתי על שולחן ערוך – יורה דעה",
+        "en": "Kereti on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Kereti sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Kereti: Kereti u'Peleti, Warsaw, 1878 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_kessef_hakodashim",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_kessef_hakodashim.json.gz",
+      "bytes": 323449,
+      "sha256": "23946d08d5d017bef36d445d15a6c71682c586e7e99ebc6182b43975fa8e2216",
+      "title": {
+        "he": "כסף הקדשים על שולחן ערוך – חושן משפט",
+        "en": "Kessef HaKodashim on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Kessef HaKodashim sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Kessef HaKodashim: Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_ketzot_hachoshen",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_ketzot_hachoshen.json.gz",
+      "bytes": 1095408,
+      "sha256": "db9c940e25967b589289649eb0d66beca42e8af7bfcf32621e8968e54d2697e3",
+      "title": {
+        "he": "קצות החושן על שולחן ערוך – חושן משפט",
+        "en": "Ketzot HaChoshen on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Ketzot HaChoshen sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Ketzot HaChoshen: Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_levushei_serad",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_levushei_serad.json.gz",
+      "bytes": 329564,
+      "sha256": "995e30c6e8205e9638410f040765f13ff162932a047bebf66685eca465898a7b",
+      "title": {
+        "he": "לבושי שרד על שולחן ערוך – אורח חיים",
+        "en": "Levushei Serad on Shulchan Aruch – Orach Chayim",
+        "fr": "Levushei Serad sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Levushei Serad: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_mateh_yehonatan",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_mateh_yehonatan.json.gz",
+      "bytes": 115040,
+      "sha256": "b58472c1c01a36d00cfe143a584f585807a159ca27838c7c9381ede783426853",
+      "title": {
+        "he": "מטה יהונתן על שולחן ערוך – יורה דעה",
+        "en": "Mateh Yehonatan on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Mateh Yehonatan sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Mateh Yehonatan: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_me_irat_einayim",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_me_irat_einayim.json.gz",
+      "bytes": 1255009,
+      "sha256": "c7f4ae95f410fd3fdb61c43861c34978ca8494b186761e8f62a68577c1ccc29c",
+      "title": {
+        "he": "מאירת עיניים על שולחן ערוך – חושן משפט",
+        "en": "Me'irat Einayim on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Me'irat Einayim sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Me'irat Einayim: Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_nekudot_hakesef",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_nekudot_hakesef.json.gz",
+      "bytes": 133905,
+      "sha256": "9e548dbbaecea3a91478e21ee6a77febf97b03b40c86c0a7474e15d9eaab50b9",
+      "title": {
+        "he": "נקודות הכסף על שולחן ערוך – יורה דעה",
+        "en": "Nekudot HaKesef on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Nekudot HaKesef sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Nekudot HaKesef: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_netiv_chayim",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_netiv_chayim.json.gz",
+      "bytes": 69825,
+      "sha256": "02f12dfb5afe345acac3f4fd28d93670e96fd68ebf6b7b1dfb3faad1382b9d61",
+      "title": {
+        "he": "נתיב חיים על שולחן ערוך – אורח חיים",
+        "en": "Netiv Chayim on Shulchan Aruch – Orach Chayim",
+        "fr": "Netiv Chayim sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Netiv Chayim: Maginei Eretz: Shulchan Aruch Orach Chayim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_netivot_hamishpat_beurim",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_netivot_hamishpat_beurim.json.gz",
+      "bytes": 1082643,
+      "sha256": "341607f7196d6ba72c73309962bbe1e095c89ecf0be7ae36c2eb89e635f259b7",
+      "title": {
+        "he": "נתיבות המשפט, ביאורים על שולחן ערוך – חושן משפט",
+        "en": "Netivot HaMishpat, Beurim on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Netivot HaMishpat, Beurim sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Netivot HaMishpat, Beurim: Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_netivot_hamishpat_hidushim",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_netivot_hamishpat_hidushim.json.gz",
+      "bytes": 346446,
+      "sha256": "9c728f1de02e2501cd6e7664012e517d1d534d06dbba438bc98b481e035862d5",
+      "title": {
+        "he": "נתיבות המשפט, חידושים על שולחן ערוך – חושן משפט",
+        "en": "Netivot HaMishpat, Hidushim on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Netivot HaMishpat, Hidushim sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Netivot HaMishpat, Hidushim: Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_peleti",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_peleti.json.gz",
+      "bytes": 586896,
+      "sha256": "93be7975d6ee36eac47203fa93450be08e5bb07a08f0a6cbaa499c4982c00c24",
+      "title": {
+        "he": "פלתי על שולחן ערוך – יורה דעה",
+        "en": "Peleti on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Peleti sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Peleti: Kereti u'Peleti, Warsaw, 1878 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_pitchei_teshuva",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_pitchei_teshuva.json.gz",
+      "bytes": 799174,
+      "sha256": "6c8dc649ce27f38a5bb96bc64cc9e90a76e96a742d4d60b142dfac448c61f186",
+      "title": {
+        "he": "פתחי תשובה על שולחן ערוך – חושן משפט",
+        "en": "Pitchei Teshuva on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Pitchei Teshuva sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Pitchei Teshuva: Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_pitchei_teshuva",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_pitchei_teshuva.json.gz",
+      "bytes": 869527,
+      "sha256": "b419e8ab58736ef432ae5654ffb2883a83f3859a40e82553ff8e94e0be074bd7",
+      "title": {
+        "he": "פתחי תשובה על שולחן ערוך – אבן העזר",
+        "en": "Pitchei Teshuva on Shulchan Aruch – Even HaEzer",
+        "fr": "Pitchei Teshuva sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Pitchei Teshuva: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_pitchei_teshuva",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_pitchei_teshuva.json.gz",
+      "bytes": 578428,
+      "sha256": "1beaf33b3ff24ba73592a2e1decc3b65ff75ea35333f8de7cfe8c6862885b610",
+      "title": {
+        "he": "פתחי תשובה על שולחן ערוך – יורה דעה",
+        "en": "Pitchei Teshuva on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Pitchei Teshuva sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Pitchei Teshuva: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_cm_rabbi_akiva_eiger",
+      "work": "sa_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_cm_rabbi_akiva_eiger.json.gz",
+      "bytes": 153141,
+      "sha256": "d03d34d4173b625ed17ae5bb4453dd1b0bbfa98f89e1d6a8856d145f5e5136d3",
+      "title": {
+        "he": "הגהות רבי עקיבא איגר על שולחן ערוך – חושן משפט",
+        "en": "Rabbi Akiva Eiger on Shulchan Aruch – Choshen Mishpat",
+        "fr": "Rabbi Akiva Eiger sur le Choulhan Aroukh – Hochen Michpat"
+      },
+      "credit": "Rabbi Akiva Eiger: Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_eh_rabbi_akiva_eiger",
+      "work": "sa_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_eh_rabbi_akiva_eiger.json.gz",
+      "bytes": 37771,
+      "sha256": "a459fd63054b1d2bf948b40e5b043174fbe0932cfa83d2a40e3a5d1687d3135a",
+      "title": {
+        "he": "הגהות רבי עקיבא איגר על שולחן ערוך – אבן העזר",
+        "en": "Rabbi Akiva Eiger on Shulchan Aruch – Even HaEzer",
+        "fr": "Rabbi Akiva Eiger sur le Choulhan Aroukh – Even Haézer"
+      },
+      "credit": "Rabbi Akiva Eiger: Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_rabbi_akiva_eiger",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_rabbi_akiva_eiger.json.gz",
+      "bytes": 167189,
+      "sha256": "7fe1706596ba5017e045a0e606c55a47ef55a3666dff5546f496d4467d82cd17",
+      "title": {
+        "he": "הגהות רבי עקיבא איגר על שולחן ערוך – אורח חיים",
+        "en": "Rabbi Akiva Eiger on Shulchan Aruch – Orach Chayim",
+        "fr": "Rabbi Akiva Eiger sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Rabbi Akiva Eiger: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_rabbi_akiva_eiger",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_rabbi_akiva_eiger.json.gz",
+      "bytes": 212618,
+      "sha256": "9b5b0774ea1d0a97a70442bd6c9e913e2d90395ad2fd3625446e22b8842c3334",
+      "title": {
+        "he": "הגהות רבי עקיבא איגר על שולחן ערוך – יורה דעה",
+        "en": "Rabbi Akiva Eiger on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Rabbi Akiva Eiger sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Rabbi Akiva Eiger: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_sha_arei_teshuvah",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_sha_arei_teshuvah.json.gz",
+      "bytes": 351436,
+      "sha256": "4a7bcb5e7f92b69ee718289f71bacfa7e6d9946df9c19bca535db56e9da9a830",
+      "title": {
+        "he": "שערי תשובה על שולחן ערוך – אורח חיים",
+        "en": "Sha'arei Teshuvah on Shulchan Aruch – Orach Chayim",
+        "fr": "Sha'arei Teshuvah sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Sha'arei Teshuvah: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_tiferet_yisrael",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_tiferet_yisrael.json.gz",
+      "bytes": 33658,
+      "sha256": "667d69427f468fe9e8d6ef49612e6536cede27c3cbccb76c7d23ef0afbc7193b",
+      "title": {
+        "he": "תפארת ישראל על שולחן ערוך – יורה דעה",
+        "en": "Tiferet Yisrael on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Tiferet Yisrael sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Tiferet Yisrael: Ashlei Ravrevei, Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_torat_hashlamim",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_torat_hashlamim.json.gz",
+      "bytes": 50662,
+      "sha256": "a5bab525c23caf61bcba002c76b78a2a82af002dbd4ebdec660de5d7f8edc2c8",
+      "title": {
+        "he": "תורת השלמים על שולחן ערוך – יורה דעה",
+        "en": "Torat HaShlamim on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Torat HaShlamim sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Torat HaShlamim: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_oc_yad_ephraim",
+      "work": "sa_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_oc_yad_ephraim.json.gz",
+      "bytes": 142752,
+      "sha256": "2552350f063962dcb9373ffbfbba73d15df38a92c306428538260afea40ac53a",
+      "title": {
+        "he": "יד אפרים על שולחן ערוך – אורח חיים",
+        "en": "Yad Ephraim on Shulchan Aruch – Orach Chayim",
+        "fr": "Yad Ephraim sur le Choulhan Aroukh – Orah Haïm"
+      },
+      "credit": "Yad Ephraim: Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "sac_yd_yad_ephraim",
+      "work": "sa_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/sac_yd_yad_ephraim.json.gz",
+      "bytes": 166974,
+      "sha256": "d2c43c995d08f6d49afde58beb156766a51dfb9c751c03bb8f682b954b9df837",
+      "title": {
+        "he": "יד אפרים על שולחן ערוך – יורה דעה",
+        "en": "Yad Ephraim on Shulchan Aruch – Yoreh De'ah",
+        "fr": "Yad Ephraim sur le Choulhan Aroukh – Yoré Déa"
+      },
+      "credit": "Yad Ephraim: Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_cm_bach",
+      "work": "tur_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_cm_bach.json.gz",
+      "bytes": 1300551,
+      "sha256": "ec8778550d334be9d493b4cd18b14ae701bf5b6a97a59b10ca6eed5cd38a469f",
+      "title": {
+        "he": "ב\"ח על טור – חושן משפט",
+        "en": "Bach on Tur – Choshen Mishpat",
+        "fr": "Bach sur le Tour – Hochen Michpat"
+      },
+      "credit": "Bach: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_eh_bach",
+      "work": "tur_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_eh_bach.json.gz",
+      "bytes": 628440,
+      "sha256": "f7dfd97fe66a5d2bdafeb1d1b16892c1ff1bbb3410df6a7e9d25667d6b974889",
+      "title": {
+        "he": "ב\"ח על טור – אבן העזר",
+        "en": "Bach on Tur – Even HaEzer",
+        "fr": "Bach sur le Tour – Even Haézer"
+      },
+      "credit": "Bach: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_oc_bach",
+      "work": "tur_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_oc_bach.json.gz",
+      "bytes": 1527074,
+      "sha256": "d0405659a07c65896ad902d7f436f18cbd3a75cec3d934bef6d987f36288daaa",
+      "title": {
+        "he": "ב\"ח על טור – אורח חיים",
+        "en": "Bach on Tur – Orach Chayim",
+        "fr": "Bach sur le Tour – Orah Haïm"
+      },
+      "credit": "Bach: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_yd_bach",
+      "work": "tur_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_yd_bach.json.gz",
+      "bytes": 1474301,
+      "sha256": "22586a89a7d664a401a8e51987bf8f04ae07a48bb23cdb62ac5b38b198bc9257",
+      "title": {
+        "he": "ב\"ח על טור – יורה דעה",
+        "en": "Bach on Tur – Yoreh De'ah",
+        "fr": "Bach sur le Tour – Yoré Déa"
+      },
+      "credit": "Bach: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_cm_beit_yosef",
+      "work": "tur_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_cm_beit_yosef.json.gz",
+      "bytes": 1892486,
+      "sha256": "a8334b2fde936087a44d336087b159159601a69d9849685e22d0bfedd2d3bdc8",
+      "title": {
+        "he": "בית יוסף על טור – חושן משפט",
+        "en": "Beit Yosef on Tur – Choshen Mishpat",
+        "fr": "Beit Yosef sur le Tour – Hochen Michpat"
+      },
+      "credit": "Beit Yosef: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; בית יוסף, אורח חיים, נה, יג (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_eh_beit_yosef",
+      "work": "tur_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_eh_beit_yosef.json.gz",
+      "bytes": 1050565,
+      "sha256": "c74772d4ea7a062d1f7afc91b1c24ce42630528f35a079d1ca6a78795b2b5734",
+      "title": {
+        "he": "בית יוסף על טור – אבן העזר",
+        "en": "Beit Yosef on Tur – Even HaEzer",
+        "fr": "Beit Yosef sur le Tour – Even Haézer"
+      },
+      "credit": "Beit Yosef: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; בית יוסף, אורח חיים, נה, יג (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_oc_beit_yosef",
+      "work": "tur_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_oc_beit_yosef.json.gz",
+      "bytes": 2084662,
+      "sha256": "be0503da4c09688bdce36a13967dd71fe092ae0571d73d69a2db1da8e64e997b",
+      "title": {
+        "he": "בית יוסף על טור – אורח חיים",
+        "en": "Beit Yosef on Tur – Orach Chayim",
+        "fr": "Beit Yosef sur le Tour – Orah Haïm"
+      },
+      "credit": "Beit Yosef: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; בית יוסף, אורח חיים, נה, יג (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_yd_beit_yosef",
+      "work": "tur_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_yd_beit_yosef.json.gz",
+      "bytes": 2029577,
+      "sha256": "0722d1133a3b9eee13a260cc75563500d1bdb481d80c37307621a271ca0bce6b",
+      "title": {
+        "he": "בית יוסף על טור – יורה דעה",
+        "en": "Beit Yosef on Tur – Yoreh De'ah",
+        "fr": "Beit Yosef sur le Tour – Yoré Déa"
+      },
+      "credit": "Beit Yosef: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; בית יוסף, אורח חיים, נה, יג (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_cm_darkhei_moshe",
+      "work": "tur_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_cm_darkhei_moshe.json.gz",
+      "bytes": 106230,
+      "sha256": "27a2083c9afdfd81539363fbb3f2cb1afef37eb2023fed2523918e02a1caebb7",
+      "title": {
+        "he": "דרכי משה על טור – חושן משפט",
+        "en": "Darkhei Moshe on Tur – Choshen Mishpat",
+        "fr": "Darkhei Moshe sur le Tour – Hochen Michpat"
+      },
+      "credit": "Darkhei Moshe: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_eh_darkhei_moshe",
+      "work": "tur_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_eh_darkhei_moshe.json.gz",
+      "bytes": 40374,
+      "sha256": "a0dfff6ccf6b4269d70d16a3f93b19f7ef151885db4582fff061b1f1664c530f",
+      "title": {
+        "he": "דרכי משה על טור – אבן העזר",
+        "en": "Darkhei Moshe on Tur – Even HaEzer",
+        "fr": "Darkhei Moshe sur le Tour – Even Haézer"
+      },
+      "credit": "Darkhei Moshe: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_oc_darkhei_moshe",
+      "work": "tur_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_oc_darkhei_moshe.json.gz",
+      "bytes": 47937,
+      "sha256": "e7f3ae2c416cf4c4d5e700dc669365b5b254693317d0bd06b688358db95d1bf2",
+      "title": {
+        "he": "דרכי משה על טור – אורח חיים",
+        "en": "Darkhei Moshe on Tur – Orach Chayim",
+        "fr": "Darkhei Moshe sur le Tour – Orah Haïm"
+      },
+      "credit": "Darkhei Moshe: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_yd_darkhei_moshe",
+      "work": "tur_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_yd_darkhei_moshe.json.gz",
+      "bytes": 75947,
+      "sha256": "f9c39bc3108b490ed3d2713bb2e5e8b90a4e0162dbaad4918ae9437815bb6e07",
+      "title": {
+        "he": "דרכי משה על טור – יורה דעה",
+        "en": "Darkhei Moshe on Tur – Yoreh De'ah",
+        "fr": "Darkhei Moshe sur le Tour – Yoré Déa"
+      },
+      "credit": "Darkhei Moshe: Tur Orach Chaim, Vilna, 1923; Tur Even HaEzer, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_cm_drisha",
+      "work": "tur_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_cm_drisha.json.gz",
+      "bytes": 1217455,
+      "sha256": "3e2c98afa2107bc32849ac4606f1dddab158a5a4b26218b74b592ad216c2104a",
+      "title": {
+        "he": "דרישה על טור – חושן משפט",
+        "en": "Drisha on Tur – Choshen Mishpat",
+        "fr": "Drisha sur le Tour – Hochen Michpat"
+      },
+      "credit": "Drisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_eh_drisha",
+      "work": "tur_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_eh_drisha.json.gz",
+      "bytes": 282769,
+      "sha256": "e9b4947ba19db6e2044e40cccd7de214cdd1d59230a99193a52e1372932ca82e",
+      "title": {
+        "he": "דרישה על טור – אבן העזר",
+        "en": "Drisha on Tur – Even HaEzer",
+        "fr": "Drisha sur le Tour – Even Haézer"
+      },
+      "credit": "Drisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_oc_drisha",
+      "work": "tur_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_oc_drisha.json.gz",
+      "bytes": 437711,
+      "sha256": "cae78df77715ab744ef3929788ae6a316cdef88d4f359082b196027eeed0a008",
+      "title": {
+        "he": "דרישה על טור – אורח חיים",
+        "en": "Drisha on Tur – Orach Chayim",
+        "fr": "Drisha sur le Tour – Orah Haïm"
+      },
+      "credit": "Drisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_yd_drisha",
+      "work": "tur_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_yd_drisha.json.gz",
+      "bytes": 556102,
+      "sha256": "d65f23a5a2286f5a730188ba6ce98caeec0555b0b877ce23509b3387cccad237",
+      "title": {
+        "he": "דרישה על טור – יורה דעה",
+        "en": "Drisha on Tur – Yoreh De'ah",
+        "fr": "Drisha sur le Tour – Yoré Déa"
+      },
+      "credit": "Drisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_cm_prisha",
+      "work": "tur_commentary",
+      "part": "cm",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_cm_prisha.json.gz",
+      "bytes": 1302361,
+      "sha256": "adb58996389a87a74645ecd0b5d81ac04f327b9ee07804866551cc7f0a1b3c98",
+      "title": {
+        "he": "פרישה על טור – חושן משפט",
+        "en": "Prisha on Tur – Choshen Mishpat",
+        "fr": "Prisha sur le Tour – Hochen Michpat"
+      },
+      "credit": "Prisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_eh_prisha",
+      "work": "tur_commentary",
+      "part": "eh",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_eh_prisha.json.gz",
+      "bytes": 366194,
+      "sha256": "2c47c2e1135d0dfc5b97bd0cf4fa45d0bbc146c47a3f2c2e21d244aef151cf46",
+      "title": {
+        "he": "פרישה על טור – אבן העזר",
+        "en": "Prisha on Tur – Even HaEzer",
+        "fr": "Prisha sur le Tour – Even Haézer"
+      },
+      "credit": "Prisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_oc_prisha",
+      "work": "tur_commentary",
+      "part": "oc",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_oc_prisha.json.gz",
+      "bytes": 563411,
+      "sha256": "5d3bb673aaa2cde559f0579d3a725f3781adff4b85304065b6d330f935791798",
+      "title": {
+        "he": "פרישה על טור – אורח חיים",
+        "en": "Prisha on Tur – Orach Chayim",
+        "fr": "Prisha sur le Tour – Orah Haïm"
+      },
+      "credit": "Prisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "turc_yd_prisha",
+      "work": "tur_commentary",
+      "part": "yd",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/turc_yd_prisha.json.gz",
+      "bytes": 658484,
+      "sha256": "d1eb8b5360cb0a054590b88dc43ca6a46ff2dfc8eee779352baa35bd9bf101fa",
+      "title": {
+        "he": "פרישה על טור – יורה דעה",
+        "en": "Prisha on Tur – Yoreh De'ah",
+        "fr": "Prisha sur le Tour – Yoré Déa"
+      },
+      "credit": "Prisha: Tur Orach Chaim, Vilna, 1923; Tur Yoreh Deah, Vilna, 1923; Tur Choshen Mishpat: Vilna, 1923 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
     }
   ]
 }
