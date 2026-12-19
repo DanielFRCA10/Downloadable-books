@@ -12518,6 +12518,2814 @@
       "credit": "Targum Jonathan: Targum Jonathan on Numbers (via Sefaria)",
       "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
       "min_app": 2
+    },
+    {
+      "id": "mrl_amos_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "amos",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_amos_midrash_aggada.json.gz",
+      "bytes": 37107,
+      "sha256": "f1a20d152430ae13877e57267040fdb56c5ce7ea86360db350720ab5639a4da4",
+      "title": {
+        "he": "מדרשי אגדה – עמוס",
+        "en": "Aggadic midrash – Amos",
+        "fr": "Midrash aggadique – Amos"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_amos_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "amos",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_amos_midrash_halacha.json.gz",
+      "bytes": 22142,
+      "sha256": "d22a9105ee78f5bc5544bf077e299f57d7297bb47f8701bb3ab00243dce839bc",
+      "title": {
+        "he": "מדרשי הלכה – עמוס",
+        "en": "Halachic midrash – Amos",
+        "fr": "Midrash halakhique – Amos"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_amos_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "amos",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_amos_midrash_rabbah.json.gz",
+      "bytes": 59727,
+      "sha256": "53a6837ce95f35a079ae2fefca49dc72530849225744cfe8e0a02d08309557bf",
+      "title": {
+        "he": "מדרש רבה – עמוס",
+        "en": "Midrash Rabbah – Amos",
+        "fr": "Midrash Rabba – Amos"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_amos_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "amos",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_amos_yalkut_shimoni.json.gz",
+      "bytes": 37734,
+      "sha256": "c59f997331083ac97e742796129ec0aa05fae3d1c6331cd3180a49b74fc4b360",
+      "title": {
+        "he": "ילקוט שמעוני – עמוס",
+        "en": "Yalkut Shimoni – Amos",
+        "fr": "Yalkout Chimoni – Amos"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bamidbar_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "bamidbar",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bamidbar_midrash_aggada.json.gz",
+      "bytes": 189359,
+      "sha256": "efdcbd0e340302c8cac21fd6b913bcdcc60c6548f89eae7fc9cf950e96e8937e",
+      "title": {
+        "he": "מדרשי אגדה – במדבר",
+        "en": "Aggadic midrash – Numbers",
+        "fr": "Midrash aggadique – Nombres (Bamidbar)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bamidbar_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "bamidbar",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bamidbar_midrash_halacha.json.gz",
+      "bytes": 329433,
+      "sha256": "8d0dd410bbefaadf445064f328dac15e1f2a75f372b55104fe57f4e806fa635e",
+      "title": {
+        "he": "מדרשי הלכה – במדבר",
+        "en": "Halachic midrash – Numbers",
+        "fr": "Midrash halakhique – Nombres (Bamidbar)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bamidbar_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "bamidbar",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bamidbar_midrash_rabbah.json.gz",
+      "bytes": 709015,
+      "sha256": "19ae11930bc8c675e9d8c6ec00603c86a05c671a3fffe3e605f8a046e0ef6977",
+      "title": {
+        "he": "מדרש רבה – במדבר",
+        "en": "Midrash Rabbah – Numbers",
+        "fr": "Midrash Rabba – Nombres (Bamidbar)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bamidbar_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "bamidbar",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bamidbar_yalkut_shimoni.json.gz",
+      "bytes": 822999,
+      "sha256": "660db7dcd15e35f093ba1a34cf03da827c6badffee8d5d08ceb867487c8669c5",
+      "title": {
+        "he": "ילקוט שמעוני – במדבר",
+        "en": "Yalkut Shimoni – Numbers",
+        "fr": "Yalkout Chimoni – Nombres (Bamidbar)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bereshit_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "bereshit",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bereshit_midrash_aggada.json.gz",
+      "bytes": 804910,
+      "sha256": "7ae2eb6e3796ccf78e0418167ae14ca20b8ac681f5538b23f897fa3ffdf439c3",
+      "title": {
+        "he": "מדרשי אגדה – בראשית",
+        "en": "Aggadic midrash – Genesis",
+        "fr": "Midrash aggadique – Genèse (Béréchit)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Seder Olam Zuta, Rabbi M. Grossberg. London, 1910; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bereshit_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "bereshit",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bereshit_midrash_halacha.json.gz",
+      "bytes": 176859,
+      "sha256": "3df7fb376af7636a5b25f5b98f338073359b2242d5bb0d48334271aaac163379",
+      "title": {
+        "he": "מדרשי הלכה – בראשית",
+        "en": "Halachic midrash – Genesis",
+        "fr": "Midrash halakhique – Genèse (Béréchit)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bereshit_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "bereshit",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bereshit_midrash_rabbah.json.gz",
+      "bytes": 1682743,
+      "sha256": "4a5bcb5c8883c93a848b423e0729d44757b25608d5b0a7ac682fccf0e268949f",
+      "title": {
+        "he": "מדרש רבה – בראשית",
+        "en": "Midrash Rabbah – Genesis",
+        "fr": "Midrash Rabba – Genèse (Béréchit)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_bereshit_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "bereshit",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_bereshit_yalkut_shimoni.json.gz",
+      "bytes": 1045882,
+      "sha256": "858bf261db5b4c4e82bb252864ebe184b32dd82869f3cf5e71932fcf94ea083f",
+      "title": {
+        "he": "ילקוט שמעוני – בראשית",
+        "en": "Yalkut Shimoni – Genesis",
+        "fr": "Yalkout Chimoni – Genèse (Béréchit)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chagai_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "chagai",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chagai_midrash_aggada.json.gz",
+      "bytes": 9881,
+      "sha256": "de3d53d998d58b37249e51156c183f585b07b76f035e1ed9ce2c6714276ea3dc",
+      "title": {
+        "he": "מדרשי אגדה – חגי",
+        "en": "Aggadic midrash – Haggai",
+        "fr": "Midrash aggadique – Aggée (Hagaï)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chagai_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "chagai",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chagai_midrash_halacha.json.gz",
+      "bytes": 3863,
+      "sha256": "63caa633087a99c4b2d08fc5a6f62118937fc736e8c9c22e35a6c1a93f402079",
+      "title": {
+        "he": "מדרשי הלכה – חגי",
+        "en": "Halachic midrash – Haggai",
+        "fr": "Midrash halakhique – Aggée (Hagaï)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chagai_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "chagai",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chagai_midrash_rabbah.json.gz",
+      "bytes": 7250,
+      "sha256": "01e8863090cbf579738fec1efab1813a14f01d7e0aa3bcf7f2ab060b9d47409b",
+      "title": {
+        "he": "מדרש רבה – חגי",
+        "en": "Midrash Rabbah – Haggai",
+        "fr": "Midrash Rabba – Aggée (Hagaï)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chagai_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "chagai",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chagai_yalkut_shimoni.json.gz",
+      "bytes": 2409,
+      "sha256": "b337e45b5a2130da4234b8337718518cea131bfdc76edb7ef3397ab7d0f0bd74",
+      "title": {
+        "he": "ילקוט שמעוני – חגי",
+        "en": "Yalkut Shimoni – Haggai",
+        "fr": "Yalkout Chimoni – Aggée (Hagaï)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chavakuk_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "chavakuk",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chavakuk_midrash_aggada.json.gz",
+      "bytes": 28534,
+      "sha256": "77f0b8f3d6f337404c684e5e6cacba398a0a47f102d8f00c010b5b115b45757d",
+      "title": {
+        "he": "מדרשי אגדה – חבקוק",
+        "en": "Aggadic midrash – Habakkuk",
+        "fr": "Midrash aggadique – Habacuc (Havakouk)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chavakuk_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "chavakuk",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chavakuk_midrash_halacha.json.gz",
+      "bytes": 13252,
+      "sha256": "1362b5b8e19eb906132ecd566ff9ae88ee06fe31c4349c0be60c0d93d51718fb",
+      "title": {
+        "he": "מדרשי הלכה – חבקוק",
+        "en": "Halachic midrash – Habakkuk",
+        "fr": "Midrash halakhique – Habacuc (Havakouk)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chavakuk_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "chavakuk",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chavakuk_midrash_rabbah.json.gz",
+      "bytes": 22230,
+      "sha256": "fd613a8777a4d28f923dd017344581020184174827667353a6aed3bb11da1449",
+      "title": {
+        "he": "מדרש רבה – חבקוק",
+        "en": "Midrash Rabbah – Habakkuk",
+        "fr": "Midrash Rabba – Habacuc (Havakouk)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_chavakuk_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "chavakuk",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_chavakuk_yalkut_shimoni.json.gz",
+      "bytes": 26653,
+      "sha256": "ad5b9683e74b8222a50214ed68a3d143293ab46d673f11f25e7462c3a1b496dd",
+      "title": {
+        "he": "ילקוט שמעוני – חבקוק",
+        "en": "Yalkut Shimoni – Habakkuk",
+        "fr": "Yalkout Chimoni – Habacuc (Havakouk)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_daniel_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "daniel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_daniel_midrash_aggada.json.gz",
+      "bytes": 100893,
+      "sha256": "b49bc53a5ad51380bf702423c1124cc8409e76858a780c57fa2b93b50727a99d",
+      "title": {
+        "he": "מדרשי אגדה – דניאל",
+        "en": "Aggadic midrash – Daniel",
+        "fr": "Midrash aggadique – Daniel"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; The Commentary of R. Tobia ben Elieser on Canticles. London, 1908; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_daniel_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "daniel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_daniel_midrash_halacha.json.gz",
+      "bytes": 33627,
+      "sha256": "91e829016ca71582f0a4c690b2f0d972b44ddce62dfd3e8c8e6bf77b2487b127",
+      "title": {
+        "he": "מדרשי הלכה – דניאל",
+        "en": "Halachic midrash – Daniel",
+        "fr": "Midrash halakhique – Daniel"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_daniel_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "daniel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_daniel_midrash_rabbah.json.gz",
+      "bytes": 135341,
+      "sha256": "a583ad3fb290abb37079393aa9aad2b97a89c0400b520c4f28f1dc1eb19df300",
+      "title": {
+        "he": "מדרש רבה – דניאל",
+        "en": "Midrash Rabbah – Daniel",
+        "fr": "Midrash Rabba – Daniel"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_daniel_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "daniel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_daniel_yalkut_shimoni.json.gz",
+      "bytes": 71335,
+      "sha256": "c7d5fed66cfe92227a9d63fd144565484a539635ea8217708073a3bb833c80b2",
+      "title": {
+        "he": "ילקוט שמעוני – דניאל",
+        "en": "Yalkut Shimoni – Daniel",
+        "fr": "Yalkout Chimoni – Daniel"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_devarim_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "devarim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_devarim_midrash_aggada.json.gz",
+      "bytes": 317058,
+      "sha256": "5a56eff0bf4eed796a8748ccb72c6d3852755e70052ac3944119579c4410b1ce",
+      "title": {
+        "he": "מדרשי אגדה – דברים",
+        "en": "Aggadic midrash – Deuteronomy",
+        "fr": "Midrash aggadique – Deutéronome (Devarim)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_devarim_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "devarim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_devarim_midrash_halacha.json.gz",
+      "bytes": 825342,
+      "sha256": "9428a069bd3c35699bb398feca023a403cdd3f518dd1811e6b7a4c107aa4fe3d",
+      "title": {
+        "he": "מדרשי הלכה – דברים",
+        "en": "Halachic midrash – Deuteronomy",
+        "fr": "Midrash halakhique – Deutéronome (Devarim)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_devarim_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "devarim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_devarim_midrash_rabbah.json.gz",
+      "bytes": 683474,
+      "sha256": "11b502a5a0ff6eb2ee0ab6f2d02ebe741793ed001519a3f4edf11f0bea38ebcc",
+      "title": {
+        "he": "מדרש רבה – דברים",
+        "en": "Midrash Rabbah – Deuteronomy",
+        "fr": "Midrash Rabba – Deutéronome (Devarim)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_devarim_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "devarim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_devarim_yalkut_shimoni.json.gz",
+      "bytes": 1168963,
+      "sha256": "9d1d3ee5afbbad34206107e4deed9e285549ec2cf6c9e26361a2e7c0d5bc7664",
+      "title": {
+        "he": "ילקוט שמעוני – דברים",
+        "en": "Yalkut Shimoni – Deuteronomy",
+        "fr": "Yalkout Chimoni – Deutéronome (Devarim)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_a_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_a_midrash_aggada.json.gz",
+      "bytes": 50865,
+      "sha256": "cc5f1750be4dd40ab8faac136af2b100501240d2521c9bc0bf818be585ee1c24",
+      "title": {
+        "he": "מדרשי אגדה – דברי הימים א",
+        "en": "Aggadic midrash – I Chronicles",
+        "fr": "Midrash aggadique – I Chroniques (Divré HaYamim I)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_a_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_a_midrash_halacha.json.gz",
+      "bytes": 19379,
+      "sha256": "d01bfc3a98e5c2d8feaa3ac2bd755e80f12d7e66df7c6500dc7ec4994e622e7f",
+      "title": {
+        "he": "מדרשי הלכה – דברי הימים א",
+        "en": "Halachic midrash – I Chronicles",
+        "fr": "Midrash halakhique – I Chroniques (Divré HaYamim I)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_a_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_a_midrash_rabbah.json.gz",
+      "bytes": 113516,
+      "sha256": "e262817a8eecf838a8137678f020bb0b365bf422fff5ca5d91c096c744cd3fba",
+      "title": {
+        "he": "מדרש רבה – דברי הימים א",
+        "en": "Midrash Rabbah – I Chronicles",
+        "fr": "Midrash Rabba – I Chroniques (Divré HaYamim I)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_a_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_a_yalkut_shimoni.json.gz",
+      "bytes": 67205,
+      "sha256": "6eb04547020729074db720b6e8229034fa918877977ba82dc24e6372643e632f",
+      "title": {
+        "he": "ילקוט שמעוני – דברי הימים א",
+        "en": "Yalkut Shimoni – I Chronicles",
+        "fr": "Yalkout Chimoni – I Chroniques (Divré HaYamim I)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_b_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_b_midrash_aggada.json.gz",
+      "bytes": 28043,
+      "sha256": "171db0305670553031eb54d860fb581c7aafe278a7aa6dfd1f416efbca1ec806",
+      "title": {
+        "he": "מדרשי אגדה – דברי הימים ב",
+        "en": "Aggadic midrash – II Chronicles",
+        "fr": "Midrash aggadique – II Chroniques (Divré HaYamim II)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_b_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_b_midrash_halacha.json.gz",
+      "bytes": 22445,
+      "sha256": "043809d11f3b4fdb90704bc542c01eabc3c3fe0dd07bf12b25cb481ee083d20c",
+      "title": {
+        "he": "מדרשי הלכה – דברי הימים ב",
+        "en": "Halachic midrash – II Chronicles",
+        "fr": "Midrash halakhique – II Chroniques (Divré HaYamim II)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_b_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_b_midrash_rabbah.json.gz",
+      "bytes": 104089,
+      "sha256": "c8cd61eba71ef37ffa02dcf62e3e5f902c3a0d59e4b8246d8774c07d882b8d1b",
+      "title": {
+        "he": "מדרש רבה – דברי הימים ב",
+        "en": "Midrash Rabbah – II Chronicles",
+        "fr": "Midrash Rabba – II Chroniques (Divré HaYamim II)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_divrei_hayamim_b_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "divrei_hayamim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_divrei_hayamim_b_yalkut_shimoni.json.gz",
+      "bytes": 44243,
+      "sha256": "d699522996b452ef43c1ff25dcc32fe2b4002b707fd5a23332dff64f1713961c",
+      "title": {
+        "he": "ילקוט שמעוני – דברי הימים ב",
+        "en": "Yalkut Shimoni – II Chronicles",
+        "fr": "Yalkout Chimoni – II Chroniques (Divré HaYamim II)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_eicha_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "eicha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_eicha_midrash_aggada.json.gz",
+      "bytes": 100655,
+      "sha256": "64c3b2ca09dfcb49380170c74d57a1fcae896201a7ae10fcda4ed3c8ac55edd9",
+      "title": {
+        "he": "מדרשי אגדה – איכה",
+        "en": "Aggadic midrash – Lamentations",
+        "fr": "Midrash aggadique – Lamentations (Eikha)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_eicha_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "eicha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_eicha_midrash_halacha.json.gz",
+      "bytes": 6764,
+      "sha256": "c71ad687e58c0d3b6658ed90d1b4dc87c37003fed9e865db95598d347c5da532",
+      "title": {
+        "he": "מדרשי הלכה – איכה",
+        "en": "Halachic midrash – Lamentations",
+        "fr": "Midrash halakhique – Lamentations (Eikha)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_eicha_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "eicha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_eicha_midrash_rabbah.json.gz",
+      "bytes": 110096,
+      "sha256": "9857b70f384656fde47e92a381b49651743ecadbe1bd385d7f6a93a72c31250c",
+      "title": {
+        "he": "מדרש רבה – איכה",
+        "en": "Midrash Rabbah – Lamentations",
+        "fr": "Midrash Rabba – Lamentations (Eikha)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_eicha_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "eicha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_eicha_yalkut_shimoni.json.gz",
+      "bytes": 35690,
+      "sha256": "f1677d08db49a08501211958e1ee83bda66147b2b1726c44b873f85010800fa6",
+      "title": {
+        "he": "ילקוט שמעוני – איכה",
+        "en": "Yalkut Shimoni – Lamentations",
+        "fr": "Yalkout Chimoni – Lamentations (Eikha)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_esther_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "esther",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_esther_midrash_aggada.json.gz",
+      "bytes": 60318,
+      "sha256": "5ee55a8e65ac2aeb4e08ffb42d85f2a808b212479d5f722316a0fc6af72d0b1a",
+      "title": {
+        "he": "מדרשי אגדה – אסתר",
+        "en": "Aggadic midrash – Esther",
+        "fr": "Midrash aggadique – Esther"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_esther_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "esther",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_esther_midrash_halacha.json.gz",
+      "bytes": 7782,
+      "sha256": "140484c423851a28bbda1be7e390c0462c99d3cb530424be3781709df84c8ae2",
+      "title": {
+        "he": "מדרשי הלכה – אסתר",
+        "en": "Halachic midrash – Esther",
+        "fr": "Midrash halakhique – Esther"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_esther_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "esther",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_esther_midrash_rabbah.json.gz",
+      "bytes": 135590,
+      "sha256": "fca1575ba32bb21628c8750946729b2023ca0887055dd6eb69890a2d51907cee",
+      "title": {
+        "he": "מדרש רבה – אסתר",
+        "en": "Midrash Rabbah – Esther",
+        "fr": "Midrash Rabba – Esther"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_esther_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "esther",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_esther_yalkut_shimoni.json.gz",
+      "bytes": 30796,
+      "sha256": "51acbb9b01e4776b89dcc70aadc30f33133297ac7b5c2b1f9284aa0657b5ee4f",
+      "title": {
+        "he": "ילקוט שמעוני – אסתר",
+        "en": "Yalkut Shimoni – Esther",
+        "fr": "Yalkout Chimoni – Esther"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ezra_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "ezra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ezra_midrash_aggada.json.gz",
+      "bytes": 15338,
+      "sha256": "a32220be865c6aee660a91bda2b05226d0d83f5960635f6ffacd843c8dcfefd1",
+      "title": {
+        "he": "מדרשי אגדה – עזרא",
+        "en": "Aggadic midrash – Ezra",
+        "fr": "Midrash aggadique – Esdras (Ezra)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ezra_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "ezra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ezra_midrash_halacha.json.gz",
+      "bytes": 2777,
+      "sha256": "2b0bff1681178044778225eb48fba230a7d12b489c172b3552b5911802b0c474",
+      "title": {
+        "he": "מדרשי הלכה – עזרא",
+        "en": "Halachic midrash – Ezra",
+        "fr": "Midrash halakhique – Esdras (Ezra)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ezra_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "ezra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ezra_midrash_rabbah.json.gz",
+      "bytes": 31808,
+      "sha256": "7005cf4e0721926ec1836f004605bed0989a4d71acdaed30d59b2ed99a781be4",
+      "title": {
+        "he": "מדרש רבה – עזרא",
+        "en": "Midrash Rabbah – Ezra",
+        "fr": "Midrash Rabba – Esdras (Ezra)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ezra_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "ezra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ezra_yalkut_shimoni.json.gz",
+      "bytes": 15678,
+      "sha256": "2ad9fc706a0241d2017a2673d08d034437dac00c84162cdd3ad0d75782191be7",
+      "title": {
+        "he": "ילקוט שמעוני – עזרא",
+        "en": "Yalkut Shimoni – Ezra",
+        "fr": "Yalkout Chimoni – Esdras (Ezra)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_hoshea_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "hoshea",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_hoshea_midrash_aggada.json.gz",
+      "bytes": 83673,
+      "sha256": "80685301b2ea96f8ef2f81752a158b3755eccf3031855a8a79cff837dca9d6f3",
+      "title": {
+        "he": "מדרשי אגדה – הושע",
+        "en": "Aggadic midrash – Hosea",
+        "fr": "Midrash aggadique – Osée (Hochéa)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_hoshea_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "hoshea",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_hoshea_midrash_halacha.json.gz",
+      "bytes": 28426,
+      "sha256": "23b0ff94ad4251206cc135ba86b76efcb668d867aebfbef8eed61ced2a549387",
+      "title": {
+        "he": "מדרשי הלכה – הושע",
+        "en": "Halachic midrash – Hosea",
+        "fr": "Midrash halakhique – Osée (Hochéa)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_hoshea_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "hoshea",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_hoshea_midrash_rabbah.json.gz",
+      "bytes": 97258,
+      "sha256": "acc3ff4f0d52fa3032a807ff978688989ae188517c648c4def88ec4cb619209f",
+      "title": {
+        "he": "מדרש רבה – הושע",
+        "en": "Midrash Rabbah – Hosea",
+        "fr": "Midrash Rabba – Osée (Hochéa)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_hoshea_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "hoshea",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_hoshea_yalkut_shimoni.json.gz",
+      "bytes": 54517,
+      "sha256": "5efca5c31d3a441e9797f8ac12d5bca25b2aa81daf4c9df45e89b66217dc8427",
+      "title": {
+        "he": "ילקוט שמעוני – הושע",
+        "en": "Yalkut Shimoni – Hosea",
+        "fr": "Yalkout Chimoni – Osée (Hochéa)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_iyov_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "iyov",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_iyov_midrash_aggada.json.gz",
+      "bytes": 154261,
+      "sha256": "f55b2c0e77d9935619fadb8db316b5f643b384bf6d359c4aa6b850b624a93cf2",
+      "title": {
+        "he": "מדרשי אגדה – איוב",
+        "en": "Aggadic midrash – Job",
+        "fr": "Midrash aggadique – Job (Iyov)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_iyov_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "iyov",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_iyov_midrash_halacha.json.gz",
+      "bytes": 48334,
+      "sha256": "364428b0a451e610c142842d7a673311eb399803befb8da8efba702e2d86ec42",
+      "title": {
+        "he": "מדרשי הלכה – איוב",
+        "en": "Halachic midrash – Job",
+        "fr": "Midrash halakhique – Job (Iyov)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_iyov_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "iyov",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_iyov_midrash_rabbah.json.gz",
+      "bytes": 261459,
+      "sha256": "1612f56f0d50c2ddce5640f5e07280b5862db534c279071d8fbb4421830cfe6e",
+      "title": {
+        "he": "מדרש רבה – איוב",
+        "en": "Midrash Rabbah – Job",
+        "fr": "Midrash Rabba – Job (Iyov)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_iyov_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "iyov",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_iyov_yalkut_shimoni.json.gz",
+      "bytes": 138210,
+      "sha256": "fd5204e970efe18ffd6d9e5bc87119113a77b9051f7700e3e086a63462799a2e",
+      "title": {
+        "he": "ילקוט שמעוני – איוב",
+        "en": "Yalkut Shimoni – Job",
+        "fr": "Yalkout Chimoni – Job (Iyov)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_kohelet_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "kohelet",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_kohelet_midrash_aggada.json.gz",
+      "bytes": 130241,
+      "sha256": "d99cb5b7714f4359353a4c384c0845d63c5f65ea8b77be2aa563ad14adbc970c",
+      "title": {
+        "he": "מדרשי אגדה – קהלת",
+        "en": "Aggadic midrash – Ecclesiastes",
+        "fr": "Midrash aggadique – Ecclésiaste (Kohélet)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_kohelet_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "kohelet",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_kohelet_midrash_halacha.json.gz",
+      "bytes": 16342,
+      "sha256": "cbed6c9734c194efdf7c7789707ab9930cc0377d0f63b343309560757f01ee9c",
+      "title": {
+        "he": "מדרשי הלכה – קהלת",
+        "en": "Halachic midrash – Ecclesiastes",
+        "fr": "Midrash halakhique – Ecclésiaste (Kohélet)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_kohelet_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "kohelet",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_kohelet_midrash_rabbah.json.gz",
+      "bytes": 215673,
+      "sha256": "d4c3a4200e19c27fa30c4da00a8be1bc6ac4a8dc2017524cd47611360a55d41e",
+      "title": {
+        "he": "מדרש רבה – קהלת",
+        "en": "Midrash Rabbah – Ecclesiastes",
+        "fr": "Midrash Rabba – Ecclésiaste (Kohélet)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880) (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_kohelet_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "kohelet",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_kohelet_yalkut_shimoni.json.gz",
+      "bytes": 83037,
+      "sha256": "49af2d30e8429c5d55ec720f4299d35c5658f9adbfde2d85a2caaecd59a01cdd",
+      "title": {
+        "he": "ילקוט שמעוני – קהלת",
+        "en": "Yalkut Shimoni – Ecclesiastes",
+        "fr": "Yalkout Chimoni – Ecclésiaste (Kohélet)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_malachi_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "malachi",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_malachi_midrash_aggada.json.gz",
+      "bytes": 41933,
+      "sha256": "29a2d45105f0e76c09df0817f3848c2d97078dc60ddea245fd3b51dd21547416",
+      "title": {
+        "he": "מדרשי אגדה – מלאכי",
+        "en": "Aggadic midrash – Malachi",
+        "fr": "Midrash aggadique – Malachie (Malakhi)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_malachi_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "malachi",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_malachi_midrash_halacha.json.gz",
+      "bytes": 15923,
+      "sha256": "fca63f805a59b65cf3b348c1b5c39d9ee7245a8f2bd18f5f605d68a5d2cb26a7",
+      "title": {
+        "he": "מדרשי הלכה – מלאכי",
+        "en": "Halachic midrash – Malachi",
+        "fr": "Midrash halakhique – Malachie (Malakhi)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_malachi_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "malachi",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_malachi_midrash_rabbah.json.gz",
+      "bytes": 80743,
+      "sha256": "c0b165c03c6e9eee634dfa789acd7766e4be95e1d562f4e21082c6333f860769",
+      "title": {
+        "he": "מדרש רבה – מלאכי",
+        "en": "Midrash Rabbah – Malachi",
+        "fr": "Midrash Rabba – Malachie (Malakhi)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_malachi_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "malachi",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_malachi_yalkut_shimoni.json.gz",
+      "bytes": 43677,
+      "sha256": "f3cbdee952b1d81b35e943d0bfbbf6e867cf11ca277924e24a2d513295f0886a",
+      "title": {
+        "he": "ילקוט שמעוני – מלאכי",
+        "en": "Yalkut Shimoni – Malachi",
+        "fr": "Yalkout Chimoni – Malachie (Malakhi)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_a_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "melachim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_a_midrash_aggada.json.gz",
+      "bytes": 84219,
+      "sha256": "e651b2f657c29e78adf4b89144806c37819b8ff10cfe5997ba60812c5e73cbcd",
+      "title": {
+        "he": "מדרשי אגדה – מלכים א",
+        "en": "Aggadic midrash – I Kings",
+        "fr": "Midrash aggadique – I Rois (Melakhim I)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_a_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "melachim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_a_midrash_halacha.json.gz",
+      "bytes": 38271,
+      "sha256": "19a7c5f97ec8ab8e79562ca9d1b1064d38c42664f280d30a0200b2590a8c304f",
+      "title": {
+        "he": "מדרשי הלכה – מלכים א",
+        "en": "Halachic midrash – I Kings",
+        "fr": "Midrash halakhique – I Rois (Melakhim I)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_a_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "melachim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_a_midrash_rabbah.json.gz",
+      "bytes": 180627,
+      "sha256": "3796068f4fd12784b45fd09cd2ecd671ab57a1e5a7b8eed44ab03d9ebf2076b1",
+      "title": {
+        "he": "מדרש רבה – מלכים א",
+        "en": "Midrash Rabbah – I Kings",
+        "fr": "Midrash Rabba – I Rois (Melakhim I)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_a_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "melachim_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_a_yalkut_shimoni.json.gz",
+      "bytes": 82446,
+      "sha256": "4f18ebbd8d7a54344e59bec9c3ba3fb003e66abf5436722893fa8733db65bf59",
+      "title": {
+        "he": "ילקוט שמעוני – מלכים א",
+        "en": "Yalkut Shimoni – I Kings",
+        "fr": "Yalkout Chimoni – I Rois (Melakhim I)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_b_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "melachim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_b_midrash_aggada.json.gz",
+      "bytes": 58230,
+      "sha256": "0f0dc783ca35179a8b1593f2affcf3ef1600832ceb9b1664660dd8217094875a",
+      "title": {
+        "he": "מדרשי אגדה – מלכים ב",
+        "en": "Aggadic midrash – II Kings",
+        "fr": "Midrash aggadique – II Rois (Melakhim II)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_b_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "melachim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_b_midrash_halacha.json.gz",
+      "bytes": 25174,
+      "sha256": "96a63a94b01a4c1e3bf3c3159b7dab70e0d0025ec4dbf32fe51dff44a79056cc",
+      "title": {
+        "he": "מדרשי הלכה – מלכים ב",
+        "en": "Halachic midrash – II Kings",
+        "fr": "Midrash halakhique – II Rois (Melakhim II)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_b_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "melachim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_b_midrash_rabbah.json.gz",
+      "bytes": 82906,
+      "sha256": "7a6bbce0d375aa3c6021a38fa60d58ed7431643f2007bf7ec4df9c956030d0d7",
+      "title": {
+        "he": "מדרש רבה – מלכים ב",
+        "en": "Midrash Rabbah – II Kings",
+        "fr": "Midrash Rabba – II Rois (Melakhim II)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_melachim_b_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "melachim_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_melachim_b_yalkut_shimoni.json.gz",
+      "bytes": 53952,
+      "sha256": "aac8a65824682172cf107fd8308fcd04a7172f282455525e223a09935b70dec1",
+      "title": {
+        "he": "ילקוט שמעוני – מלכים ב",
+        "en": "Yalkut Shimoni – II Kings",
+        "fr": "Yalkout Chimoni – II Rois (Melakhim II)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_micha_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "micha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_micha_midrash_aggada.json.gz",
+      "bytes": 51537,
+      "sha256": "d2138ee02d8e2e4286fb44576bcad11d573af413336d4895804780ee46626f2d",
+      "title": {
+        "he": "מדרשי אגדה – מיכה",
+        "en": "Aggadic midrash – Micah",
+        "fr": "Midrash aggadique – Michée (Mikha)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_micha_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "micha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_micha_midrash_halacha.json.gz",
+      "bytes": 17782,
+      "sha256": "b8841f16877bfd6c138040ca4699d4e4d7e21e0e23ed4b155510674ceb03f953",
+      "title": {
+        "he": "מדרשי הלכה – מיכה",
+        "en": "Halachic midrash – Micah",
+        "fr": "Midrash halakhique – Michée (Mikha)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_micha_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "micha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_micha_midrash_rabbah.json.gz",
+      "bytes": 52591,
+      "sha256": "e6f290d2464b47aa345d9f503e9377b078102a5e8ed20e7da738f46c6dc9ebef",
+      "title": {
+        "he": "מדרש רבה – מיכה",
+        "en": "Midrash Rabbah – Micah",
+        "fr": "Midrash Rabba – Michée (Mikha)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_micha_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "micha",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_micha_yalkut_shimoni.json.gz",
+      "bytes": 31465,
+      "sha256": "3c25321fac98216bd93850ee413ce37c07977ae111f3dae41e236d8fa68611c5",
+      "title": {
+        "he": "ילקוט שמעוני – מיכה",
+        "en": "Yalkut Shimoni – Micah",
+        "fr": "Yalkout Chimoni – Michée (Mikha)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_mishlei_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "mishlei",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_mishlei_midrash_aggada.json.gz",
+      "bytes": 347614,
+      "sha256": "b7f117c84f9b892480c9c2d31f101f199b78c19c2277c8aa500a27fd4d9d0096",
+      "title": {
+        "he": "מדרשי אגדה – משלי",
+        "en": "Aggadic midrash – Proverbs",
+        "fr": "Midrash aggadique – Proverbes (Michlé)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_mishlei_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "mishlei",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_mishlei_midrash_halacha.json.gz",
+      "bytes": 74800,
+      "sha256": "c6cf745797b52fea287e671ce1e8440b1ea6a1189ba36af383d3c18567143ffe",
+      "title": {
+        "he": "מדרשי הלכה – משלי",
+        "en": "Halachic midrash – Proverbs",
+        "fr": "Midrash halakhique – Proverbes (Michlé)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_mishlei_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "mishlei",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_mishlei_midrash_rabbah.json.gz",
+      "bytes": 369681,
+      "sha256": "f95bb0af729adadd13d4e42bc7230a051f048c3099c047e2915fbe61edc05338",
+      "title": {
+        "he": "מדרש רבה – משלי",
+        "en": "Midrash Rabbah – Proverbs",
+        "fr": "Midrash Rabba – Proverbes (Michlé)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880) (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_mishlei_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "mishlei",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_mishlei_yalkut_shimoni.json.gz",
+      "bytes": 246560,
+      "sha256": "35e134337e5913a5b719d630623bbd9b644c41be0c6aba424d2ad1b322f50c81",
+      "title": {
+        "he": "ילקוט שמעוני – משלי",
+        "en": "Yalkut Shimoni – Proverbs",
+        "fr": "Yalkout Chimoni – Proverbes (Michlé)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nachum_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "nachum",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nachum_midrash_aggada.json.gz",
+      "bytes": 11843,
+      "sha256": "d912b1e84a6dede2c9a432a4acf70db594b7b37b63f4ce85dfbaac1af1bdffe0",
+      "title": {
+        "he": "מדרשי אגדה – נחום",
+        "en": "Aggadic midrash – Nahum",
+        "fr": "Midrash aggadique – Nahum (Nahoum)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nachum_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "nachum",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nachum_midrash_halacha.json.gz",
+      "bytes": 1493,
+      "sha256": "689862132384bc108baa93e4ccbefc78e8e675ecdae837fd5fd0208077a29875",
+      "title": {
+        "he": "מדרשי הלכה – נחום",
+        "en": "Halachic midrash – Nahum",
+        "fr": "Midrash halakhique – Nahum (Nahoum)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nachum_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "nachum",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nachum_midrash_rabbah.json.gz",
+      "bytes": 19273,
+      "sha256": "4d27d6a1595655f473b9e491f07f00e298d676433f9da829c3a137b523fc6b83",
+      "title": {
+        "he": "מדרש רבה – נחום",
+        "en": "Midrash Rabbah – Nahum",
+        "fr": "Midrash Rabba – Nahum (Nahoum)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nachum_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "nachum",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nachum_yalkut_shimoni.json.gz",
+      "bytes": 12162,
+      "sha256": "a0e9e406709a14b29520deca3b9cd3a8d592f9bf64bde2e04c79ea4d1ed1df85",
+      "title": {
+        "he": "ילקוט שמעוני – נחום",
+        "en": "Yalkut Shimoni – Nahum",
+        "fr": "Yalkout Chimoni – Nahum (Nahoum)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nechemia_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "nechemia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nechemia_midrash_aggada.json.gz",
+      "bytes": 18338,
+      "sha256": "69dc6ddd1aa8043aac184cc6be25219ec6587ccb95997cca32cf7d8072e7acd3",
+      "title": {
+        "he": "מדרשי אגדה – נחמיה",
+        "en": "Aggadic midrash – Nehemiah",
+        "fr": "Midrash aggadique – Néhémie (Nehemia)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nechemia_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "nechemia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nechemia_midrash_halacha.json.gz",
+      "bytes": 4117,
+      "sha256": "01e7b8fe3d53646fc46811995eeb883bf6c23256d9cd7b6f1f28293e44fd130f",
+      "title": {
+        "he": "מדרשי הלכה – נחמיה",
+        "en": "Halachic midrash – Nehemiah",
+        "fr": "Midrash halakhique – Néhémie (Nehemia)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nechemia_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "nechemia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nechemia_midrash_rabbah.json.gz",
+      "bytes": 30012,
+      "sha256": "f25cbf5785330255ae218fd8e42c1667e4431f341c0ab52a9c501ade06fa5bcb",
+      "title": {
+        "he": "מדרש רבה – נחמיה",
+        "en": "Midrash Rabbah – Nehemiah",
+        "fr": "Midrash Rabba – Néhémie (Nehemia)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_nechemia_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "nechemia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_nechemia_yalkut_shimoni.json.gz",
+      "bytes": 19212,
+      "sha256": "32f29cec8b69ca71b8477d50cb1711c782ddec6d0b0713d4d68822a0c24e06d6",
+      "title": {
+        "he": "ילקוט שמעוני – נחמיה",
+        "en": "Yalkut Shimoni – Nehemiah",
+        "fr": "Yalkout Chimoni – Néhémie (Nehemia)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ovadia_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "ovadia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ovadia_midrash_aggada.json.gz",
+      "bytes": 13285,
+      "sha256": "59acb440422386c75c1dd91e5901b45530b6b50d9675a2b6dbf8e42898bbbb85",
+      "title": {
+        "he": "מדרשי אגדה – עובדיה",
+        "en": "Aggadic midrash – Obadiah",
+        "fr": "Midrash aggadique – Abdias (Ovadia)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Canticles. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ovadia_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "ovadia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ovadia_midrash_halacha.json.gz",
+      "bytes": 3557,
+      "sha256": "693c9af06898c486582f5b383b6fb8fce6b043058b37382f327adbe263f3c1ee",
+      "title": {
+        "he": "מדרשי הלכה – עובדיה",
+        "en": "Halachic midrash – Obadiah",
+        "fr": "Midrash halakhique – Abdias (Ovadia)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ovadia_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "ovadia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ovadia_midrash_rabbah.json.gz",
+      "bytes": 14320,
+      "sha256": "b5d95df5468eff796041206c9f5b4f223cc50b617d6bec515c348159ce2851ef",
+      "title": {
+        "he": "מדרש רבה – עובדיה",
+        "en": "Midrash Rabbah – Obadiah",
+        "fr": "Midrash Rabba – Abdias (Ovadia)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_ovadia_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "ovadia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_ovadia_yalkut_shimoni.json.gz",
+      "bytes": 11404,
+      "sha256": "199b772d8711f925d7ad021afdb7fd637ff41f75af7e4761997d42be01954937",
+      "title": {
+        "he": "ילקוט שמעוני – עובדיה",
+        "en": "Yalkut Shimoni – Obadiah",
+        "fr": "Yalkout Chimoni – Abdias (Ovadia)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_rut_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "rut",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_rut_midrash_aggada.json.gz",
+      "bytes": 28615,
+      "sha256": "28484fb494faae1fa1ee21b923e861dab84cf985bafe7f0c4e4d8b0b0c9feac9",
+      "title": {
+        "he": "מדרשי אגדה – רות",
+        "en": "Aggadic midrash – Ruth",
+        "fr": "Midrash aggadique – Ruth"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_rut_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "rut",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_rut_midrash_halacha.json.gz",
+      "bytes": 5567,
+      "sha256": "452ed26098682cf4db31656b85b8ed69c97532888949a9e8276be2be9347cc4f",
+      "title": {
+        "he": "מדרשי הלכה – רות",
+        "en": "Halachic midrash – Ruth",
+        "fr": "Midrash halakhique – Ruth"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_rut_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "rut",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_rut_midrash_rabbah.json.gz",
+      "bytes": 61661,
+      "sha256": "1947adb987bb6a427e773be0b9d172fd566bb66d4ad0ffbc901d3502729c06ab",
+      "title": {
+        "he": "מדרש רבה – רות",
+        "en": "Midrash Rabbah – Ruth",
+        "fr": "Midrash Rabba – Ruth"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_rut_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "rut",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_rut_yalkut_shimoni.json.gz",
+      "bytes": 10839,
+      "sha256": "0b64ddc8a26fb0f58d84dce240a38eff305d8d6b133b7c6b04658b7c5ffa8e80",
+      "title": {
+        "he": "ילקוט שמעוני – רות",
+        "en": "Yalkut Shimoni – Ruth",
+        "fr": "Yalkout Chimoni – Ruth"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shemot_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "shemot",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shemot_midrash_aggada.json.gz",
+      "bytes": 496552,
+      "sha256": "96811e36010aeeb9423b7bd00e49bd2ea045177b68f9129a98183983b36836c1",
+      "title": {
+        "he": "מדרשי אגדה – שמות",
+        "en": "Aggadic midrash – Exodus",
+        "fr": "Midrash aggadique – Exode (Chemot)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shemot_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "shemot",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shemot_midrash_halacha.json.gz",
+      "bytes": 342361,
+      "sha256": "d0377651fc5b7df0d00bda18b2233746011f94f9ad3b11f798ca85cae22e0f91",
+      "title": {
+        "he": "מדרשי הלכה – שמות",
+        "en": "Halachic midrash – Exodus",
+        "fr": "Midrash halakhique – Exode (Chemot)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shemot_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "shemot",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shemot_midrash_rabbah.json.gz",
+      "bytes": 1311279,
+      "sha256": "0dd6306d4b4058f08d9df9a416c5373ccb5adc6d1f63101e0eb4e12c777acb6a",
+      "title": {
+        "he": "מדרש רבה – שמות",
+        "en": "Midrash Rabbah – Exodus",
+        "fr": "Midrash Rabba – Exode (Chemot)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shemot_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "shemot",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shemot_yalkut_shimoni.json.gz",
+      "bytes": 1151280,
+      "sha256": "cb6a55bf69665f85b9c9d9bc0ab251c2a7f0a9cb062a3c2d93c7e067214dcd70",
+      "title": {
+        "he": "ילקוט שמעוני – שמות",
+        "en": "Yalkut Shimoni – Exodus",
+        "fr": "Yalkout Chimoni – Exode (Chemot)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shir_hashirim_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "shir_hashirim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shir_hashirim_midrash_aggada.json.gz",
+      "bytes": 135051,
+      "sha256": "445555d3ada5a35a67b854d98980988f190ba89fab25701dd3f081ed733b04f0",
+      "title": {
+        "he": "מדרשי אגדה – שיר השירים",
+        "en": "Aggadic midrash – Song of Songs",
+        "fr": "Midrash aggadique – Cantique des Cantiques (Chir HaChirim)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Canticles. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shir_hashirim_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "shir_hashirim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shir_hashirim_midrash_halacha.json.gz",
+      "bytes": 25028,
+      "sha256": "56cdf2a6e4abd5f1484cc99700fb165f215faa069725a98a4d3a6fd666ed26a6",
+      "title": {
+        "he": "מדרשי הלכה – שיר השירים",
+        "en": "Halachic midrash – Song of Songs",
+        "fr": "Midrash halakhique – Cantique des Cantiques (Chir HaChirim)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shir_hashirim_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "shir_hashirim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shir_hashirim_midrash_rabbah.json.gz",
+      "bytes": 264169,
+      "sha256": "f44c2f167dffba92b79e6e6abccfa726f090d2bc5aeb8b6f3e1e45bedb86295d",
+      "title": {
+        "he": "מדרש רבה – שיר השירים",
+        "en": "Midrash Rabbah – Song of Songs",
+        "fr": "Midrash Rabba – Cantique des Cantiques (Chir HaChirim)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shir_hashirim_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "shir_hashirim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shir_hashirim_yalkut_shimoni.json.gz",
+      "bytes": 112926,
+      "sha256": "4e6e29f5ab571b0f4b0fcad830566e08556e764ec2d8afde7dbeca8810cffdaf",
+      "title": {
+        "he": "ילקוט שמעוני – שיר השירים",
+        "en": "Yalkut Shimoni – Song of Songs",
+        "fr": "Yalkout Chimoni – Cantique des Cantiques (Chir HaChirim)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_a_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "shmuel_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_a_midrash_aggada.json.gz",
+      "bytes": 173903,
+      "sha256": "8887fbbe75750a1ac0c76d23ae7a05be4afa8cd8a601a034a6925f3357719390",
+      "title": {
+        "he": "מדרשי אגדה – שמואל א",
+        "en": "Aggadic midrash – I Samuel",
+        "fr": "Midrash aggadique – I Samuel (Chmouel I)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_a_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "shmuel_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_a_midrash_halacha.json.gz",
+      "bytes": 30716,
+      "sha256": "86185f1dacc313e1ad11fc4cc0c50533af7bd3d6c4e81d7658d8b0302b859f27",
+      "title": {
+        "he": "מדרשי הלכה – שמואל א",
+        "en": "Halachic midrash – I Samuel",
+        "fr": "Midrash halakhique – I Samuel (Chmouel I)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_a_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "shmuel_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_a_midrash_rabbah.json.gz",
+      "bytes": 176062,
+      "sha256": "5e1a54810a98b7b54a55d4f184300e5974b42e409e0e4258a20c178455453c58",
+      "title": {
+        "he": "מדרש רבה – שמואל א",
+        "en": "Midrash Rabbah – I Samuel",
+        "fr": "Midrash Rabba – I Samuel (Chmouel I)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_a_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "shmuel_a",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_a_yalkut_shimoni.json.gz",
+      "bytes": 105731,
+      "sha256": "2f21c6a4779ff34b61f4a23f837ab46070d428f39392226453ce6d4d7882c418",
+      "title": {
+        "he": "ילקוט שמעוני – שמואל א",
+        "en": "Yalkut Shimoni – I Samuel",
+        "fr": "Yalkout Chimoni – I Samuel (Chmouel I)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_b_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "shmuel_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_b_midrash_aggada.json.gz",
+      "bytes": 82473,
+      "sha256": "7f5b14b33f13c27903894631ff03b2f4787529f16e9b2f76b6f78b50d457a6b4",
+      "title": {
+        "he": "מדרשי אגדה – שמואל ב",
+        "en": "Aggadic midrash – II Samuel",
+        "fr": "Midrash aggadique – II Samuel (Chmouel II)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_b_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "shmuel_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_b_midrash_halacha.json.gz",
+      "bytes": 22867,
+      "sha256": "452289a3debfd57fed5855f0ddc4c8d835e685eea50f8c86a019320545157ec8",
+      "title": {
+        "he": "מדרשי הלכה – שמואל ב",
+        "en": "Halachic midrash – II Samuel",
+        "fr": "Midrash halakhique – II Samuel (Chmouel II)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_b_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "shmuel_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_b_midrash_rabbah.json.gz",
+      "bytes": 77369,
+      "sha256": "37f207a8e9148a9823e9632d8da67b7e590216ebf1cc9984de702dc981fa056a",
+      "title": {
+        "he": "מדרש רבה – שמואל ב",
+        "en": "Midrash Rabbah – II Samuel",
+        "fr": "Midrash Rabba – II Samuel (Chmouel II)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shmuel_b_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "shmuel_b",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shmuel_b_yalkut_shimoni.json.gz",
+      "bytes": 64275,
+      "sha256": "632a24530dd7d0ec63fb62219976185d9a0c72715b876707f2df3372b2afc813",
+      "title": {
+        "he": "ילקוט שמעוני – שמואל ב",
+        "en": "Yalkut Shimoni – II Samuel",
+        "fr": "Yalkout Chimoni – II Samuel (Chmouel II)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shofetim_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "shofetim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shofetim_midrash_aggada.json.gz",
+      "bytes": 53021,
+      "sha256": "e7a6f63213050ad2e91726160949722464cff770b5deca08719325ce4cbaf497",
+      "title": {
+        "he": "מדרשי אגדה – שופטים",
+        "en": "Aggadic midrash – Judges",
+        "fr": "Midrash aggadique – Juges (Choftim)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shofetim_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "shofetim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shofetim_midrash_halacha.json.gz",
+      "bytes": 28068,
+      "sha256": "79b340d4a83de68891049d1de27c79bc24e0073e9a2a574c9a4440c703c71be4",
+      "title": {
+        "he": "מדרשי הלכה – שופטים",
+        "en": "Halachic midrash – Judges",
+        "fr": "Midrash halakhique – Juges (Choftim)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shofetim_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "shofetim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shofetim_midrash_rabbah.json.gz",
+      "bytes": 113432,
+      "sha256": "fdf45af100346e6b4047012d8b87f5ed4b14ca69d84c234aacd31ea8f6dce3c0",
+      "title": {
+        "he": "מדרש רבה – שופטים",
+        "en": "Midrash Rabbah – Judges",
+        "fr": "Midrash Rabba – Juges (Choftim)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_shofetim_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "shofetim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_shofetim_yalkut_shimoni.json.gz",
+      "bytes": 59979,
+      "sha256": "42e91d57d2e6ae1281e64cb412643948c0ce3764f649fc0e564d968800775d91",
+      "title": {
+        "he": "ילקוט שמעוני – שופטים",
+        "en": "Yalkut Shimoni – Judges",
+        "fr": "Yalkout Chimoni – Juges (Choftim)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tehillim_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "tehillim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tehillim_midrash_aggada.json.gz",
+      "bytes": 1224400,
+      "sha256": "ed58d4669669defcdc6e75fcac58afc79342a3af415d921b379f29a5578f7f2c",
+      "title": {
+        "he": "מדרשי אגדה – תהילים",
+        "en": "Aggadic midrash – Psalms",
+        "fr": "Midrash aggadique – Psaumes (Tehilim)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tehillim_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "tehillim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tehillim_midrash_halacha.json.gz",
+      "bytes": 217570,
+      "sha256": "c9ffd834ef4e6819de3a17b0d5557971fd2883e4274f2d499e9438c5f636f83b",
+      "title": {
+        "he": "מדרשי הלכה – תהילים",
+        "en": "Halachic midrash – Psalms",
+        "fr": "Midrash halakhique – Psaumes (Tehilim)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tehillim_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "tehillim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tehillim_midrash_rabbah.json.gz",
+      "bytes": 1047972,
+      "sha256": "34209651fb04a2419046b4263adeab1865bfbfc859b9a3c34b6206ca7bfa9fde",
+      "title": {
+        "he": "מדרש רבה – תהילים",
+        "en": "Midrash Rabbah – Psalms",
+        "fr": "Midrash Rabba – Psaumes (Tehilim)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tehillim_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "tehillim",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tehillim_yalkut_shimoni.json.gz",
+      "bytes": 714772,
+      "sha256": "efe9bfa6ace72cffad0ac448acad92a4bae5bcf4f9275f9ce75cdbf3e068c357",
+      "title": {
+        "he": "ילקוט שמעוני – תהילים",
+        "en": "Yalkut Shimoni – Psalms",
+        "fr": "Yalkout Chimoni – Psaumes (Tehilim)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tzefania_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "tzefania",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tzefania_midrash_aggada.json.gz",
+      "bytes": 11288,
+      "sha256": "5dfaefedefb85239053253e141e396984f3b1e6d3f70e1887fa0119992f1d37e",
+      "title": {
+        "he": "מדרשי אגדה – צפניה",
+        "en": "Aggadic midrash – Zephaniah",
+        "fr": "Midrash aggadique – Sophonie (Tsefania)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tzefania_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "tzefania",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tzefania_midrash_halacha.json.gz",
+      "bytes": 3290,
+      "sha256": "18ceef1a0d56114600aa4dec62bdb69c0d2f7680b32c4cd640ad961620012b4c",
+      "title": {
+        "he": "מדרשי הלכה – צפניה",
+        "en": "Halachic midrash – Zephaniah",
+        "fr": "Midrash halakhique – Sophonie (Tsefania)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tzefania_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "tzefania",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tzefania_midrash_rabbah.json.gz",
+      "bytes": 16245,
+      "sha256": "abe46538a3f2ae90ec1b96aa03bdb671f4f1f0321ed8225f5012359586c8e19b",
+      "title": {
+        "he": "מדרש רבה – צפניה",
+        "en": "Midrash Rabbah – Zephaniah",
+        "fr": "Midrash Rabba – Sophonie (Tsefania)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_tzefania_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "tzefania",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_tzefania_yalkut_shimoni.json.gz",
+      "bytes": 7494,
+      "sha256": "b1df26b50d0c7be22a3384bebbada38cd490b455612ec61de8d67dab6479e36c",
+      "title": {
+        "he": "ילקוט שמעוני – צפניה",
+        "en": "Yalkut Shimoni – Zephaniah",
+        "fr": "Yalkout Chimoni – Sophonie (Tsefania)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_vayikra_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "vayikra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_vayikra_midrash_aggada.json.gz",
+      "bytes": 147333,
+      "sha256": "1524f3c0d9d3d4c8fcc2bd778e2d9db80ff367ddefb0fe1233fb81febe8beed8",
+      "title": {
+        "he": "מדרשי אגדה – ויקרא",
+        "en": "Aggadic midrash – Leviticus",
+        "fr": "Midrash aggadique – Lévitique (Vayikra)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_vayikra_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "vayikra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_vayikra_midrash_halacha.json.gz",
+      "bytes": 121073,
+      "sha256": "9684a93c58eef20607e76f757caa473156295675503f77d9c17a4a50d9d6987a",
+      "title": {
+        "he": "מדרשי הלכה – ויקרא",
+        "en": "Halachic midrash – Leviticus",
+        "fr": "Midrash halakhique – Lévitique (Vayikra)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_vayikra_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "vayikra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_vayikra_midrash_rabbah.json.gz",
+      "bytes": 413429,
+      "sha256": "35599f423f27c453bd46e863a4e489ff16f37357439d2c9a38f89d1a3812122c",
+      "title": {
+        "he": "מדרש רבה – ויקרא",
+        "en": "Midrash Rabbah – Leviticus",
+        "fr": "Midrash Rabba – Lévitique (Vayikra)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_vayikra_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "vayikra",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_vayikra_yalkut_shimoni.json.gz",
+      "bytes": 877836,
+      "sha256": "1916a85e5e001d4b5a70852012b5432950c38b8f99c2d17cc1e784b83520dbe9",
+      "title": {
+        "he": "ילקוט שמעוני – ויקרא",
+        "en": "Yalkut Shimoni – Leviticus",
+        "fr": "Yalkout Chimoni – Lévitique (Vayikra)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yechezkel_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "yechezkel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yechezkel_midrash_aggada.json.gz",
+      "bytes": 148655,
+      "sha256": "bfcc2f93165bf715f9d78b0ddd6da40e2e4159348b7e7de6c0e6f4cff15e4438",
+      "title": {
+        "he": "מדרשי אגדה – יחזקאל",
+        "en": "Aggadic midrash – Ezekiel",
+        "fr": "Midrash aggadique – Ézéchiel (Yehezkel)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Canticles. London, 1908; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yechezkel_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "yechezkel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yechezkel_midrash_halacha.json.gz",
+      "bytes": 62365,
+      "sha256": "fba05d9d88015f99d74025314068c1911036f23dc65e7f30bddca2db5a7be64a",
+      "title": {
+        "he": "מדרשי הלכה – יחזקאל",
+        "en": "Halachic midrash – Ezekiel",
+        "fr": "Midrash halakhique – Ézéchiel (Yehezkel)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yechezkel_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "yechezkel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yechezkel_midrash_rabbah.json.gz",
+      "bytes": 280699,
+      "sha256": "1b66d9ebaba2c9bd9fe0c505341b59378df367bcce47e9e7d8f3a6b632e6236f",
+      "title": {
+        "he": "מדרש רבה – יחזקאל",
+        "en": "Midrash Rabbah – Ezekiel",
+        "fr": "Midrash Rabba – Ézéchiel (Yehezkel)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yechezkel_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "yechezkel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yechezkel_yalkut_shimoni.json.gz",
+      "bytes": 162128,
+      "sha256": "606eca1c08550ce82cec59088f446a4ff302d05951178253124f55616997971a",
+      "title": {
+        "he": "ילקוט שמעוני – יחזקאל",
+        "en": "Yalkut Shimoni – Ezekiel",
+        "fr": "Yalkout Chimoni – Ézéchiel (Yehezkel)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yehoshua_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "yehoshua",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yehoshua_midrash_aggada.json.gz",
+      "bytes": 44149,
+      "sha256": "40511c62ab7529b2e1594248264de61fb46ee236a102e4905affcc655c9f017b",
+      "title": {
+        "he": "מדרשי אגדה – יהושע",
+        "en": "Aggadic midrash – Joshua",
+        "fr": "Midrash aggadique – Josué (Yehoshoua)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yehoshua_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "yehoshua",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yehoshua_midrash_halacha.json.gz",
+      "bytes": 49461,
+      "sha256": "1f8288bfa3ae9989dba08ee8ce04e47a348c14c106e0f94c72e4b2ab93351523",
+      "title": {
+        "he": "מדרשי הלכה – יהושע",
+        "en": "Halachic midrash – Joshua",
+        "fr": "Midrash halakhique – Josué (Yehoshoua)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yehoshua_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "yehoshua",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yehoshua_midrash_rabbah.json.gz",
+      "bytes": 110249,
+      "sha256": "5e9be78a824ef34a9ad1ea5abb11f8e8915393da8611772617b91afd40b5c134",
+      "title": {
+        "he": "מדרש רבה – יהושע",
+        "en": "Midrash Rabbah – Joshua",
+        "fr": "Midrash Rabba – Josué (Yehoshoua)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yehoshua_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "yehoshua",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yehoshua_yalkut_shimoni.json.gz",
+      "bytes": 125312,
+      "sha256": "a9598d8126252c47b8547525c7c04b8878160e7117928eb9b396051aab359396",
+      "title": {
+        "he": "ילקוט שמעוני – יהושע",
+        "en": "Yalkut Shimoni – Joshua",
+        "fr": "Yalkout Chimoni – Josué (Yehoshoua)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yeshayahu_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "yeshayahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yeshayahu_midrash_aggada.json.gz",
+      "bytes": 576928,
+      "sha256": "e770cbe15c5966698ac1039de79e52e1e87fdc5108dfc1ed3fba1800dbda0701",
+      "title": {
+        "he": "מדרשי אגדה – ישעיה",
+        "en": "Aggadic midrash – Isaiah",
+        "fr": "Midrash aggadique – Isaïe (Yéchayahou)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Canticles. London, 1908; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yeshayahu_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "yeshayahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yeshayahu_midrash_halacha.json.gz",
+      "bytes": 152631,
+      "sha256": "acc260fbd6487972cb9c377cf9638918302372c24a6bd524ba99d31aa466e990",
+      "title": {
+        "he": "מדרשי הלכה – ישעיה",
+        "en": "Halachic midrash – Isaiah",
+        "fr": "Midrash halakhique – Isaïe (Yéchayahou)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yeshayahu_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "yeshayahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yeshayahu_midrash_rabbah.json.gz",
+      "bytes": 739730,
+      "sha256": "ba6af2c4c5fb049d65cd878b6eaae190a42d9459cd69d821e38ed028ef333a48",
+      "title": {
+        "he": "מדרש רבה – ישעיה",
+        "en": "Midrash Rabbah – Isaiah",
+        "fr": "Midrash Rabba – Isaïe (Yéchayahou)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yeshayahu_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "yeshayahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yeshayahu_yalkut_shimoni.json.gz",
+      "bytes": 460806,
+      "sha256": "9b2a99f61d44ffb335b7157717c1a0a44fc198fce87c177a6dda3b904ffb9f24",
+      "title": {
+        "he": "ילקוט שמעוני – ישעיה",
+        "en": "Yalkut Shimoni – Isaiah",
+        "fr": "Yalkout Chimoni – Isaïe (Yéchayahou)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yirmiyahu_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "yirmiyahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yirmiyahu_midrash_aggada.json.gz",
+      "bytes": 246244,
+      "sha256": "c03e38b6c9473840dda71cb3f2db3f6e7e3c0934d43bec2e2ff4214b350b3f06",
+      "title": {
+        "he": "מדרשי אגדה – ירמיה",
+        "en": "Aggadic midrash – Jeremiah",
+        "fr": "Midrash aggadique – Jérémie (Yirmiyahou)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Canticles. London, 1908; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yirmiyahu_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "yirmiyahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yirmiyahu_midrash_halacha.json.gz",
+      "bytes": 93287,
+      "sha256": "94701e1e99dfd9729cbcc24b0baa35344f343488f3bc0257e014130825a60600",
+      "title": {
+        "he": "מדרשי הלכה – ירמיה",
+        "en": "Halachic midrash – Jeremiah",
+        "fr": "Midrash halakhique – Jérémie (Yirmiyahou)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yirmiyahu_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "yirmiyahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yirmiyahu_midrash_rabbah.json.gz",
+      "bytes": 287968,
+      "sha256": "fec2a452b5cf81c6f314b3156ab22cb42356a3a5f8963059756b893cfabe03dd",
+      "title": {
+        "he": "מדרש רבה – ירמיה",
+        "en": "Midrash Rabbah – Jeremiah",
+        "fr": "Midrash Rabba – Jérémie (Yirmiyahou)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yirmiyahu_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "yirmiyahu",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yirmiyahu_yalkut_shimoni.json.gz",
+      "bytes": 204979,
+      "sha256": "2a8eb1f4d6ef1566487afca29106cc97a08a005f5b23d1c3a05e392ce6441076",
+      "title": {
+        "he": "ילקוט שמעוני – ירמיה",
+        "en": "Yalkut Shimoni – Jeremiah",
+        "fr": "Yalkout Chimoni – Jérémie (Yirmiyahou)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yoel_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "yoel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yoel_midrash_aggada.json.gz",
+      "bytes": 18350,
+      "sha256": "d62aba332ca420d89928bf10eec8ea5ef034a213c4f2106dd5bcb976571fdc48",
+      "title": {
+        "he": "מדרשי אגדה – יואל",
+        "en": "Aggadic midrash – Joel",
+        "fr": "Midrash aggadique – Joël (Yoël)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yoel_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "yoel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yoel_midrash_halacha.json.gz",
+      "bytes": 8739,
+      "sha256": "86855a7aab4ade3cd5ac37f71ab29f18ebfdea2f391cfaa003a14b1756e67f83",
+      "title": {
+        "he": "מדרשי הלכה – יואל",
+        "en": "Halachic midrash – Joel",
+        "fr": "Midrash halakhique – Joël (Yoël)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yoel_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "yoel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yoel_midrash_rabbah.json.gz",
+      "bytes": 25634,
+      "sha256": "422962108b06acb005ca04243e02fd49cbdfeaa1aac3b7abfd18454f855a5175",
+      "title": {
+        "he": "מדרש רבה – יואל",
+        "en": "Midrash Rabbah – Joel",
+        "fr": "Midrash Rabba – Joël (Yoël)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880) (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yoel_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "yoel",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yoel_yalkut_shimoni.json.gz",
+      "bytes": 13681,
+      "sha256": "46914b41e14d52f33757fe58d43cd7c1d4aecc29165b06366af878b1160fda91",
+      "title": {
+        "he": "ילקוט שמעוני – יואל",
+        "en": "Yalkut Shimoni – Joel",
+        "fr": "Yalkout Chimoni – Joël (Yoël)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yona_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "yona",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yona_midrash_aggada.json.gz",
+      "bytes": 15391,
+      "sha256": "60b6d1f2676a4ce0bf61088e3638a22d18fced9dda4c0fdf8f7ce4fe7f9de8bd",
+      "title": {
+        "he": "מדרשי אגדה – יונה",
+        "en": "Aggadic midrash – Jonah",
+        "fr": "Midrash aggadique – Jonas (Yona)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; OYW; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; The Commentary of R. Tobia ben Elieser on Echah. London, 1908 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yona_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "yona",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yona_midrash_halacha.json.gz",
+      "bytes": 2020,
+      "sha256": "acdecc03a6af6826d62794a54f67dd5f011f71b5451c8ff8867a4dc9ad3970f9",
+      "title": {
+        "he": "מדרשי הלכה – יונה",
+        "en": "Halachic midrash – Jonah",
+        "fr": "Midrash halakhique – Jonas (Yona)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yona_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "yona",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yona_midrash_rabbah.json.gz",
+      "bytes": 14265,
+      "sha256": "59389178f79c3bb3e0b29533a2873052aa352f58be01fd9cd535ec482b8564e3",
+      "title": {
+        "he": "מדרש רבה – יונה",
+        "en": "Midrash Rabbah – Jonah",
+        "fr": "Midrash Rabba – Jonas (Yona)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_yona_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "yona",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_yona_yalkut_shimoni.json.gz",
+      "bytes": 7754,
+      "sha256": "d19d97c9e52ba936322a030b329507202a6d96c1dcaa7c059816ab58d8390e31",
+      "title": {
+        "he": "ילקוט שמעוני – יונה",
+        "en": "Yalkut Shimoni – Jonah",
+        "fr": "Yalkout Chimoni – Jonas (Yona)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_zecharia_midrash_aggada",
+      "work": "midrash_verse",
+      "part": "zecharia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_zecharia_midrash_aggada.json.gz",
+      "bytes": 59719,
+      "sha256": "5ee65e6e3ce695c6863c3255f26e883e44638f34ef5f89b939457681923ba8ad",
+      "title": {
+        "he": "מדרשי אגדה – זכריה",
+        "en": "Aggadic midrash – Zechariah",
+        "fr": "Midrash aggadique – Zacharie (Zekharia)"
+      },
+      "credit": "Aggadic midrash: Krakow, 1893; Krakow, 1903; New York, 1934; OYW; Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Sifre DeAgadeta, Vilna 1886; Tanna deBei Eliyahu Zuta; The Commentary of R. Tobia ben Elieser on Echah. London, 1908; Yalkut Talmud Torah. Cincinnati, 1940 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_zecharia_midrash_halacha",
+      "work": "midrash_verse",
+      "part": "zecharia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_zecharia_midrash_halacha.json.gz",
+      "bytes": 20203,
+      "sha256": "c528e4d351c1d3ce0a4857467f0807a528c78978d96a713f059f6f9f88318da0",
+      "title": {
+        "he": "מדרשי הלכה – זכריה",
+        "en": "Halachic midrash – Zechariah",
+        "fr": "Midrash halakhique – Zacharie (Zekharia)"
+      },
+      "credit": "Halachic midrash: Berlin, 1908; Leipzig, 1917; Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Sefaria Vocalized Edition; Sifrei Devarim, Hebrew; Wikisource (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_zecharia_midrash_rabbah",
+      "work": "midrash_verse",
+      "part": "zecharia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_zecharia_midrash_rabbah.json.gz",
+      "bytes": 102321,
+      "sha256": "f0ab22839315873f7b1a15d6ddb5e5f3d16bb7de5b212fe0f9a5e25a1187c88e",
+      "title": {
+        "he": "מדרש רבה – זכריה",
+        "en": "Midrash Rabbah – Zechariah",
+        "fr": "Midrash Rabba – Zacharie (Zekharia)"
+      },
+      "credit": "Midrash Rabbah: Midrash Rabbah -- TE; Midrash Ruth Rabbah, edited by Prof. Meron Bialik Lerner, 1971; OYW (segmentation according to Warsaw 1880); Seder Olam, Warsaw 1904 (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
+    },
+    {
+      "id": "mrl_zecharia_yalkut_shimoni",
+      "work": "midrash_verse",
+      "part": "zecharia",
+      "version": 1,
+      "schema": 1,
+      "file": "packs/mrl_zecharia_yalkut_shimoni.json.gz",
+      "bytes": 52582,
+      "sha256": "7929d0ed1fef2d3e67bd2006f7100249824b66e14540ffa651ec8e71b02bca30",
+      "title": {
+        "he": "ילקוט שמעוני – זכריה",
+        "en": "Yalkut Shimoni – Zechariah",
+        "fr": "Yalkout Chimoni – Zacharie (Zekharia)"
+      },
+      "credit": "Yalkut Shimoni: Torat Emet; Yalkut Shimoni on Nach (via Sefaria)",
+      "licence": "Merged Sefaria text; the licence of each source edition is not declared in the export; used by owner decision (2 Dec 2026)",
+      "min_app": 2
     }
   ]
 }
