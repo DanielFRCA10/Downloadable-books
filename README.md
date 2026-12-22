@@ -11,3 +11,5 @@ Two versions of every part: the Lemberg edition (public domain, with commentator
 Status: first packs added, 8 Dec 2026: the four parts of the Shulchan Aruch (Orach Chayim, Yoreh De'ah, Even HaEzer, Choshen Mishpat; public-domain Lemberg editions with the Rema's glosses kept separate). They need app version 2 or later, which has the Shulchan Aruch reader (not yet released).
 
 Added 17 Dec 2026: commentaries on the Shulchan Aruch (work `sa_commentary`): Taz, Magen Avraham and Mishnah Berurah on Orach Chayim, Taz and Shach on Yoreh De'ah, Shach on Choshen Mishpat, Taz on Even HaEzer. Each comment is tied to its seif (`v`). Comments that could not be tied with certainty are left out.
+
+Added 22 Dec 2026: the Babylonian Talmud (work `bavli`): 37 tractates, one pack each, vocalized Aramaic of the William Davidson Edition (via Sefaria; CC BY-NC as published by Sefaria, not declared in the export file). Nazir 33b has no Gemara text, so that pack goes from 33a to 34a.
