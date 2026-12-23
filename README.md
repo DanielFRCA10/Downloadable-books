@@ -15,3 +15,5 @@ Added 17 Dec 2026: commentaries on the Shulchan Aruch (work `sa_commentary`): Ta
 Added 22 Dec 2026: the Babylonian Talmud (work `bavli`): 37 tractates, one pack each, vocalized Aramaic of the William Davidson Edition (via Sefaria; CC BY-NC as published by Sefaria, not declared in the export file). Nazir 33b has no Gemara text, so that pack goes from 33a to 34a.
 
 Added 23 Dec 2026: commentaries on the Babylonian Talmud (work `talmud_commentary`): Rashi and Tosafot (36 tractates each), Rashbam (3), Ran on Nedarim and the commentary (Mefaresh) on Tamid, 77 packs, Vilna Edition (via Sefaria). Each comment is tied to its Gemara segment (`v`); the unit is the page side. Public Domain, except Rashi and Tosafot on Sanhedrin (Wikisource contributors, CC BY-SA); Rashbam, Ran and Mefaresh: licence not declared in the export.
+
+Added 23 Dec 2026: the Hebrew translation and explanation of Rabbi Adin Steinsaltz (William Davidson Edition - Hebrew, Koren, CC BY-NC, via Sefaria): 37 packs `tlc_<tractate>_steinsaltz`, one text per Gemara segment. Non-commercial use only.
