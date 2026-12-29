@@ -19,3 +19,5 @@ Added 23 Dec 2026: commentaries on the Babylonian Talmud (work `talmud_commentar
 Added 23 Dec 2026: the Hebrew translation and explanation of Rabbi Adin Steinsaltz (William Davidson Edition - Hebrew, Koren, CC BY-NC, via Sefaria): 37 packs `tlc_<tractate>_steinsaltz`, one text per Gemara segment. Non-commercial use only.
 
 Added 24 Dec 2026: the English translation of Rabbi Adin Steinsaltz (William Davidson Edition - English, Koren, CC BY-NC, via Sefaria): 37 packs `tlc_<tractate>_davidson`, one text per Gemara segment, the translated words in bold. Non-commercial use only.
+
+Added 29 Dec 2026: the dictionary of Kabbalah names, gate 23 of Pardes Rimonim by R. Moshe Cordovero (Koretz 1780; digital text by Sefaria), one pack `dict_kabbalah_pardes`, 924 entries in full. Only the layout changes: the word an entry explains is bold, and one small drawing is marked [ציור]. The licence of this digital edition is not declared in the export; used by owner decision (2 Dec 2026).
